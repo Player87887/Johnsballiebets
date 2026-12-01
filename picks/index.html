@@ -142,6 +142,16 @@
 
   dialog#pick-dlg { margin:auto; width:min(520px, calc(100vw - 32px)); max-height:calc(100vh - 32px); background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:14px; padding:0; }
   dialog#pick-dlg::backdrop { background:rgba(5,8,12,.7); }
+  dialog#combi-dlg { margin:auto; width:min(640px, calc(100vw - 32px)); max-height:calc(100vh - 32px); background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:14px; padding:0; }
+  dialog#combi-dlg::backdrop { background:rgba(5,8,12,.7); }
+  #combi-form { padding:20px; display:flex; flex-direction:column; gap:14px; }
+  #combi-form h3 { font-size:17px; font-weight:800; letter-spacing:-0.3px; }
+  .cl-rij { border:1px solid var(--line-soft); border-radius:9px; padding:10px 12px; display:flex; flex-direction:column; gap:8px; }
+  .cl-rij .cl-naam { font-size:13px; font-weight:700; }
+  .cl-rij .cl-auto { font-family:var(--mono); font-size:11px; color:var(--ink-faint); }
+  .cl-grid { display:grid; grid-template-columns:1.3fr .7fr 1.4fr; gap:8px; }
+  @media (max-width:560px) { .cl-grid { grid-template-columns:1fr 1fr; } .cl-grid .fld:last-child { grid-column:1 / -1; } }
+  .hand-tag { display:inline-block; margin-left:6px; font-family:var(--mono); font-size:10px; padding:1px 6px; border-radius:5px; border:1px solid var(--warn); color:var(--warn); }
   #pick-form { padding:20px; display:flex; flex-direction:column; gap:14px; }
   #pick-form h3 { font-size:17px; font-weight:800; letter-spacing:-0.3px; }
   .fld { display:flex; flex-direction:column; gap:5px; min-width:0; }
@@ -173,6 +183,9 @@
   .edit-btn { display:none; margin-top:6px; margin-right:4px; background:none; border:1px solid var(--line); color:var(--ink-faint); font-family:var(--mono); font-size:10.5px; padding:2px 8px; border-radius:6px; cursor:pointer; }
   .edit-btn:hover { border-color:var(--signal); color:var(--signal); }
   body.beheer .edit-btn { display:inline-block; }
+  .combi-edit-btn { display:none; margin-left:8px; vertical-align:middle; background:none; border:1px solid var(--line); color:var(--ink-faint); font-family:var(--mono); font-size:10.5px; padding:2px 8px; border-radius:6px; cursor:pointer; }
+  .combi-edit-btn:hover { border-color:var(--signal); color:var(--signal); }
+  body.beheer .combi-edit-btn { display:inline-block; }
   .handmatig { font-family:var(--mono); font-size:9.5px; color:var(--ink-faint); border:1px dashed var(--line); padding:1px 7px; border-radius:20px; white-space:nowrap; }
   .f-fout { color:var(--neg); font-size:12.5px; }
   .f-fout:empty { display:none; }
@@ -376,6 +389,35 @@
       <div class="dlg-actions">
         <button type="button" class="btn ghost" id="f-cancel">Annuleren</button>
         <button type="submit" class="btn primary" id="f-submit">Toevoegen</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="combi-dlg">
+    <form id="combi-form" novalidate>
+      <h3 id="c-titel">Combi wijzigen</h3>
+      <div id="c-legs"></div>
+      <div class="cl-rij">
+        <div class="cl-naam">Hele combi</div>
+        <div class="cl-grid">
+          <label class="fld"><span>Resultaat</span><select id="c-gf">
+            <option value="">Automatisch (uit de legs)</option><option value="G">Gewonnen</option>
+            <option value="F">Verloren</option><option value="P">Push / inzet terug</option>
+            <option value="C">Cash-out</option><option value="M">Meerdere keer goed (factor)</option></select></label>
+          <label class="fld" id="c-winst-wrap"><span>Winst/verlies €</span><input id="c-winst" inputmode="decimal" placeholder="auto"></label>
+          <label class="fld" id="c-factor-wrap" hidden><span>Factor (× goed)</span><input id="c-factor" inputmode="decimal" placeholder="1"></label>
+          <label class="fld"><span>Notitie</span><input id="c-notitie" autocomplete="off" placeholder="bv. cash-out bij 1-0"></label>
+          <label class="fld"><span>Inzet €</span><input id="c-inzet" inputmode="decimal"></label>
+        </div>
+      </div>
+      <div class="res-preview" id="c-preview" style="align-self:flex-start"></div>
+      <p class="res-uitleg">Early payout (2 goals voorsprong): zet die leg op <b>Gewonnen</b>. Dat blijft staan, ook als de wedstrijd daarna anders afloopt.
+        <b>Vervalt</b> = leg telt niet mee (odd 1). <b>Factor</b>: hoe vaak je de uitbetaling kreeg (0 = verloren, 1 = gewoon goed, 3 = drie keer);
+        winst = inzet × odd × factor − inzet. Alles op Automatisch = de server rekent het weer zelf af. Wordt meteen in GitHub opgeslagen.</p>
+      <div class="f-fout" id="c-fout"></div>
+      <div class="dlg-actions">
+        <button type="button" class="btn ghost" id="c-delete" style="margin-right:auto;color:var(--neg)">🗑 Combi verwijderen</button>
+        <button type="button" class="btn ghost" id="c-cancel">Annuleren</button>
+        <button type="submit" class="btn primary" id="c-submit">Opslaan</button>
       </div>
     </form>
   </dialog>
@@ -1828,16 +1870,60 @@ async function laadCombi() {
   if (!t) return;
   try { COMBI = JSON.parse(t); } catch(e) {}
 }
-function combiWeken() { return ((COMBI && COMBI.weken) || []).filter(w => (w.combis || []).length || (w.inleiding || []).length); }
-function nCombi() { const w = combiWeken(); return w.length ? (w[w.length - 1].combis || []).length : 0; }
+// Verwijderde combi's (en de oude categorieën) niet tonen en niet meetellen
+const OUDE_CATEGORIEEN = ['Middel', 'Hoge odd'];
+const RISICO = { 'Kort & veilig': 1, 'Lang & veilig': 2, 'Kort & scherp': 3, 'Lang & middel': 4, 'Mega': 5 };
+function zichtbaar(c) { return !((c.handmatig || {}).verwijderd) && !OUDE_CATEGORIEEN.includes(c.naam); }
+function zCombis(w) { return (w.combis || []).filter(zichtbaar); }
+function risicoVan(c) { return RISICO[c.naam] || c.risico || 0; }
+function combiWeken() { return ((COMBI && COMBI.weken) || []).filter(w => zCombis(w).length || ((w.inleiding || []).length && !(w.combis || []).length)); }
+function nCombi() { const w = combiWeken(); return w.length ? zCombis(w[w.length - 1]).length : 0; }
+// Handmatige correcties (beheer): leg.handmatig = {gf: G|F|P|V, odd, uitslag, notitie, at},
+// combi.handmatig = {gf: G|F|P|C, winst, notitie, at}. Zelfde rekenregels als de server.
+function getalNl(v) { const x = parseFloat(String(v ?? '').replace(',', '.')); return isFinite(x) ? x : null; }
+function legEff(l) {
+  const h = (l && l.handmatig) || {}, r = (l && l.resultaat) || {};
+  const odd = getalNl(h.odd) || +l.book_odd;
+  if (h.gf) return { gf: h.gf, odd, uitslag: h.uitslag || r.uitslag || '', hand: true, notitie: h.notitie || '' };
+  return { gf: r.gf || null, odd, uitslag: r.uitslag || '', hand: getalNl(h.odd) != null, notitie: '' };
+}
+function combiEff(c, legs) {
+  const h = c.handmatig || {}, inz = +c.inzet || 0;
+
+  const e = c.legs.map(i => legs[i] ? legEff(legs[i]) : { gf: null, odd: 1 });
+  const prod = f => Math.round(e.filter(f).reduce((t, x) => t * (x.odd || 1), 1) * 100) / 100;
+  const k = g => g === 'G' ? 'goed' : g === 'F' ? 'fout' : 'push';
+  const hand = e.some(x => x.hand);
+  if (h.gf === 'M') {
+    const odd = prod(x => x.gf !== 'P' && x.gf !== 'V'), fx = getalNl(h.factor), f = fx == null ? 1 : Math.max(0, fx);
+    const winst = Math.round((inz * odd * f - inz) * 100) / 100;
+    return { k: winst > 0 ? 'goed' : winst < 0 ? 'fout' : 'push', winst, odd, hand: true, factor: f, notitie: h.notitie || '' };
+  }
+  if (h.gf) {
+    const odd = h.gf === 'G' ? prod(x => x.gf !== 'P' && x.gf !== 'V') : prod(() => true);
+    const w = getalNl(h.winst);
+    const winst = w != null ? w : h.gf === 'G' ? Math.round(inz * (odd - 1) * 100) / 100 : h.gf === 'F' ? -inz : 0;
+    const gf = h.gf === 'C' ? (winst > 0 ? 'G' : winst < 0 ? 'F' : 'P') : h.gf;
+    return { k: k(gf), winst, odd: h.gf === 'C' && inz ? Math.round((inz + winst) / inz * 100) / 100 : odd,
+             hand: true, cashout: h.gf === 'C', notitie: h.notitie || '' };
+  }
+  if (e.some(x => x.gf === 'F')) return { k: 'fout', winst: -inz, odd: prod(() => true), hand };
+  if (e.length && e.every(x => ['G', 'P', 'V'].includes(x.gf))) {
+    const odd = prod(x => x.gf === 'G'), gf = e.some(x => x.gf === 'G') ? 'G' : 'P';
+    return { k: k(gf), winst: gf === 'G' ? Math.round(inz * (odd - 1) * 100) / 100 : 0, odd, hand };
+  }
+  return null;
+}
+function heeftHandmatig(c, legs) { return !!((c.handmatig || {}).gf || c.legs.some(i => legs[i] && legs[i].handmatig && (legs[i].handmatig.gf || getalNl(legs[i].handmatig.odd) != null))); }
 function legStatus(l) {
-  const r = l && l.resultaat;
-  if (r && r.gf) return { k: r.gf === 'G' ? 'goed' : r.gf === 'F' ? 'fout' : 'push', uitslag: r.uitslag || '' };
+  const ef = l && legEff(l);
+  if (ef && ef.gf) return { k: ef.gf === 'G' ? 'goed' : ef.gf === 'F' ? 'fout' : ef.gf === 'V' ? 'vervalt' : 'push', uitslag: ef.uitslag, hand: ef.hand, notitie: ef.notitie };
   // nog niet door de server afgerekend: probeer de historie-CSV (alleen als je hem zelf speelde)
   if (l && l.gespeeld) { const c = resultaatVan(l); if (c) return { k: c.uitkomst, uitslag: c.uitslag || '' }; }
   return null;
 }
 function combiStatus(c, legs) {
+  if (heeftHandmatig(c, legs)) { const s = combiEff(c, legs); if (s) return s; }
   const r = c.resultaat;
   if (r && r.gf) return { k: r.gf === 'G' ? 'goed' : r.gf === 'F' ? 'fout' : 'push', winst: +r.winst || 0, odd: r.odd || c.odd };
   const st = c.legs.map(i => legStatus(legs[i]));
@@ -1848,7 +1934,7 @@ function combiTotaal() {
   let n = 0, g = 0, inzet = 0, winst = 0;
   combiWeken().forEach(w => {
     const legs = Object.fromEntries((w.legs || []).map(l => [l.id, l]));
-    (w.combis || []).forEach(c => {
+    zCombis(w).forEach(c => {
       const s = combiStatus(c, legs); if (!s || s.voorlopig) return;
       n++; inzet += +c.inzet || 0; winst += s.winst; if (s.k === 'goed') g++;
     });
@@ -1866,7 +1952,7 @@ function combiLegHTML(l, i) {
   const kans = kh ? `kans ${Math.round(kh * 100)}%${l.kans_historie != null && Math.round(l.kans_historie * 100) !== Math.round(l.model_prob * 100) ? ` <span title="model ${Math.round(l.model_prob * 100)}%, na historie-correctie ${Math.round(l.kans_historie * 100)}%">(model ${Math.round(l.model_prob * 100)}%)</span>` : ''} · ` : '';
   const oddTag = l.odd_bron === 'afgeleid' ? '<span class="lijntag" title="Dubbele-kans-odd afgeleid uit de 1X2-odds van de bookie. Check de echte odd voordat je speelt.">≈ odd afgeleid</span>'
     : l.odd_bron === 'geschat' ? '<span class="lijntag" title="Deze lijn is niet bij de bookie opgehaald; de odd is geschat uit de modelkans en de bookie-marge. Check de echte odd.">≈ odd geschat</span>' : '';
-  const uitkomst = st ? `<span class="uitkomst ${st.k}">${st.k === 'goed' ? 'goed' : st.k === 'fout' ? 'fout' : 'push'}${st.uitslag ? ' · ' + esc(st.uitslag) : ''}</span>` : '';
+  const uitkomst = st ? `<span class="uitkomst ${st.k === 'vervalt' ? 'push' : st.k}">${st.k}${st.uitslag ? ' · ' + esc(st.uitslag) : ''}</span>${st.hand ? `<span class="hand-tag" title="Handmatig aangepast">${esc(st.notitie || 'handmatig')}</span>` : ''}` : '';
   const orig = l.origineel ? `<li class="orig">${esc(l.lijn_aangepast || '')}</li>` : '';
   return `<div class="dk-pick ${st ? st.k : ''}">
       <span class="nr">${st ? (st.k === 'goed' ? '✓' : st.k === 'fout' ? '✗' : '=') : i + 1}</span>
@@ -1881,7 +1967,7 @@ function combiLegHTML(l, i) {
         <details class="onderbouwing"><summary>waarom deze leg</summary><ul>${orig}${(l.onderbouwing || []).map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>
       </div>
       <div class="rechts">
-        <span class="odd">${l.odd_bron && l.odd_bron !== 'bookie' ? '≈' : ''}${(+l.book_odd).toFixed(2)}</span>
+        <span class="odd">${l.odd_bron && l.odd_bron !== 'bookie' && !(l.handmatig && getalNl(l.handmatig.odd)) ? '≈' : ''}${(legEff(l).odd).toFixed(2)}</span>
         <span class="sub">${kans}${evTxt}</span>
       </div>
     </div>`;
@@ -1892,12 +1978,12 @@ function combiKaartHTML(c, legs) {
   const s = combiStatus(c, legs);
   const uitbetaling = (+c.inzet || 0) * (+c.odd || 0);
   const stand = s
-    ? `<div class="stand"><b class="${s.winst > 0 ? 'plus' : s.winst < 0 ? 'min' : ''}">${fmtPL(s.winst)}</b><small>${s.k === 'goed' ? 'gewonnen' : s.k === 'fout' ? (s.voorlopig ? 'verloren (leg fout)' : 'verloren') : 'push'}</small></div>`
+    ? `<div class="stand"><b class="${s.winst > 0 ? 'plus' : s.winst < 0 ? 'min' : ''}">${fmtPL(s.winst)}</b><small>${s.factor != null && s.factor !== 1 ? `${fmtNl(s.factor, s.factor % 1 ? 1 : 0)}× goed · ` : ''}${s.cashout ? 'cash-out' : s.k === 'goed' ? 'gewonnen' : s.k === 'fout' ? (s.voorlopig ? 'verloren (leg fout)' : 'verloren') : 'push'}${s.hand ? ' · handmatig' : ''}</small></div>`
     : `<div class="stand"><b>${fmtNl(c.odd, 2)}</b><small>totale odd</small></div>`;
   return `<div class="dkaart ckaart">
       <div class="dk-kop">
         <img src="../assets/mark.png" alt="" width="46" height="46">
-        <div><div class="t1">${c.categorie ? '' : 'Combi '}<span>${esc(c.naam)}</span>${c.risico ? ` <span class="risico" title="risico ${c.risico} van 5">${'●'.repeat(c.risico)}${'○'.repeat(5 - c.risico)}</span>` : ''}</div><div class="t2">${c.legs.length} legs · odd ${fmtNl(c.odd, 2)}${c.uitleg ? ' · ' + esc(c.uitleg) : ''}</div></div>
+        <div><div class="t1">${c.categorie ? '' : 'Combi '}<span>${esc(c.naam)}</span><button type="button" class="combi-edit-btn" data-combi-edit="${esc(c.naam)}" title="Resultaat of legs aanpassen">✏️ wijzigen</button>${risicoVan(c) ? ` <span class="risico" title="risico ${risicoVan(c)} van 5">${'●'.repeat(risicoVan(c))}${'○'.repeat(5 - risicoVan(c))}</span>` : ''}</div><div class="t2">${c.legs.length} legs · odd ${fmtNl(c.odd, 2)}${c.uitleg ? ' · ' + esc(c.uitleg) : ''}</div></div>
         ${stand}
       </div>
       <div class="cijfers">
@@ -1934,7 +2020,7 @@ function renderCombi() {
   const inl = (w.inleiding || []);
   const intro = `<div class="combi-intro"><h2>Waarom deze combi's</h2><ul>${inl.map((r, i) =>
     `<li class="${i === inl.length - 1 && /^let op/i.test(r) ? 'let-op' : ''}">${esc(r)}</li>`).join('')}</ul></div>`;
-  const kaarten = (w.combis || []).map(c => combiKaartHTML(c, legs)).join('');
+  const kaarten = zCombis(w).map(c => combiKaartHTML(c, legs)).join('');
 
   const t = combiTotaal();
   let zij = `<div class="zijblok"><h3>Combi's totaal (papier)</h3>`;
@@ -1948,9 +2034,9 @@ function renderCombi() {
   const perCat = {};
   combiWeken().forEach(ww => {
     const lg = Object.fromEntries((ww.legs || []).map(l => [l.id, l]));
-    (ww.combis || []).forEach(c => {
+    zCombis(ww).forEach(c => {
       const st = combiStatus(c, lg); if (!st || st.voorlopig) return;
-      const k = perCat[c.naam] || (perCat[c.naam] = { n: 0, g: 0, inzet: 0, winst: 0, r: c.risico || 0 });
+      const k = perCat[c.naam] || (perCat[c.naam] = { n: 0, g: 0, inzet: 0, winst: 0, r: risicoVan(c) });
       k.n++; k.inzet += +c.inzet || 0; k.winst += st.winst; if (st.k === 'goed') k.g++;
     });
   });
@@ -1967,12 +2053,128 @@ function renderCombi() {
   html += `<div class="daily-grid"><div>${intro}${kaarten || '<div class="empty"><p>Deze week geen combi binnen de odd-grenzen.</p></div>'}</div><div class="zijkolom">${zij}</div></div>`;
   main.innerHTML = html;
   document.getElementById('upd').textContent = fmtUpd(COMBI.bijgewerkt);
-  document.getElementById('cnt').textContent = (w.combis || []).length;
+  document.getElementById('cnt').textContent = zCombis(w).length;
   const vb = document.getElementById('cw-vorige'), nb = document.getElementById('cw-volgende');
   if (vb) vb.onclick = () => { if (COMBI_WEEK > 0) { COMBI_WEEK--; renderCombi(); } };
   if (nb) nb.onclick = () => { if (COMBI_WEEK < weken.length - 1) { COMBI_WEEK++; renderCombi(); } };
+  document.querySelectorAll('[data-combi-edit]').forEach(b => b.onclick = () => openCombiDlg(w, b.getAttribute('data-combi-edit')));
   koppelHoofdtabs();
   koppelBeheer();
+}
+
+// ── Combi wijzigen (beheer) ─────────────────────────────────────────────
+let COMBI_EDIT = null;   // { sleutel, naam }
+function openCombiDlg(w, naam) {
+  const c = (w.combis || []).find(x => x.naam === naam); if (!c) return;
+  const legs = Object.fromEntries((w.legs || []).map(l => [l.id, l]));
+  COMBI_EDIT = { sleutel: w.sleutel, naam };
+  $('c-titel').textContent = `${naam} wijzigen · odd ${fmtNl(c.odd, 2)} · inzet €${fmtNl(c.inzet, 2)}`;
+  $('c-legs').innerHTML = c.legs.map(id => {
+    const l = legs[id]; if (!l) return '';
+    const h = l.handmatig || {}, r = l.resultaat || {};
+    const auto = r.gf ? `server: ${r.gf === 'G' ? 'goed' : r.gf === 'F' ? 'fout' : 'push'}${r.uitslag ? ' · ' + r.uitslag : ''}` : 'server: nog niet afgerekend';
+    return `<div class="cl-rij" data-leg="${esc(id)}">
+      <div class="cl-naam">${esc(l.home)} – ${esc(l.away)} · ${esc(l.label)} <span class="cl-auto">${esc(auto)}</span></div>
+      <div class="cl-grid">
+        <label class="fld"><span>Resultaat</span><select class="cl-gf">
+          <option value="">Automatisch</option>
+          <option value="G"${h.gf === 'G' ? ' selected' : ''}>Gewonnen (bv. early payout)</option>
+          <option value="F"${h.gf === 'F' ? ' selected' : ''}>Verloren</option>
+          <option value="P"${h.gf === 'P' ? ' selected' : ''}>Push</option>
+          <option value="V"${h.gf === 'V' ? ' selected' : ''}>Vervalt (void)</option></select></label>
+        <label class="fld"><span>Odd</span><input class="cl-odd" inputmode="decimal" placeholder="${(+l.book_odd).toFixed(2)}" value="${esc(h.odd ?? '')}"></label>
+        <label class="fld"><span>Notitie</span><input class="cl-not" autocomplete="off" placeholder="bv. early payout 2-0" value="${esc(h.notitie || '')}"></label>
+      </div></div>`;
+  }).join('');
+  const ch = c.handmatig || {};
+  $('c-gf').value = ch.gf || '';
+  $('c-winst').value = ch.winst ?? '';
+  $('c-factor').value = ch.factor ?? '';
+  $('c-inzet').value = ch.inzet ?? '';
+  $('c-inzet').placeholder = fmtNl(c.inzet_model ?? c.inzet, 2) + (c.inzet_model != null ? ' (ladder)' : '');
+  $('c-notitie').value = ch.notitie || '';
+  $('c-fout').textContent = '';
+  combiDlgPreview();
+  $('combi-dlg').showModal();
+}
+function leesCombiDlg() {
+  const at = new Date().toISOString();
+  const legs = {};
+  document.querySelectorAll('#c-legs [data-leg]').forEach(r => {
+    const gf = r.querySelector('.cl-gf').value, odd = r.querySelector('.cl-odd').value.trim(), not = r.querySelector('.cl-not').value.trim();
+    legs[r.getAttribute('data-leg')] = Object.assign({ at }, gf ? { gf } : {}, odd ? { odd } : {}, not && (gf || odd) ? { notitie: not } : {});
+  });
+  const gf = $('c-gf').value, winst = $('c-winst').value.trim(), not = $('c-notitie').value.trim();
+  const fac = $('c-factor').value.trim(), inzet = $('c-inzet').value.trim();
+  const combi = Object.assign({ at }, gf ? { gf } : {}, gf && gf !== 'M' && winst ? { winst } : {},
+                              gf === 'M' && fac ? { factor: fac } : {}, gf && not ? { notitie: not } : {},
+                              getalNl(inzet) > 0 ? { inzet } : {});
+  return { legs, combi };
+}
+function pasCombiToe(data, edit, wijz) {
+  const w = (data.weken || []).find(x => x.sleutel === edit.sleutel); if (!w) return null;
+  const c = (w.combis || []).find(x => x.naam === edit.naam); if (!c) return null;
+  (w.legs || []).forEach(l => { if (wijz.legs[l.id]) l.handmatig = wijz.legs[l.id]; });
+  c.handmatig = wijz.combi;
+  const iz = getalNl(wijz.combi.inzet);
+  if (iz > 0) { if (c.inzet_model == null) c.inzet_model = c.inzet; c.inzet = iz; }
+  else if (c.inzet_model != null) c.inzet = c.inzet_model;
+  return { w, c };
+}
+function combiDlgPreview() {
+  if (!COMBI_EDIT) return;
+  const kopie = JSON.parse(JSON.stringify(COMBI));
+  const r = pasCombiToe(kopie, COMBI_EDIT, leesCombiDlg()); if (!r) return;
+  const lg = Object.fromEntries((r.w.legs || []).map(l => [l.id, l]));
+  const s = combiEff(r.c, lg);
+  const p = $('c-preview');
+  $('c-winst').disabled = !$('c-gf').value;
+  $('c-factor-wrap').hidden = $('c-gf').value !== 'M';
+  $('c-winst-wrap').hidden = $('c-gf').value === 'M';
+  if (!s) { p.textContent = 'Nog open (niet alle legs afgerekend)'; p.className = 'res-preview nul'; return; }
+  p.textContent = `${s.factor != null && s.factor !== 1 ? fmtNl(s.factor, s.factor % 1 ? 1 : 0) + '× goed · ' : ''}${s.cashout ? 'cash-out' : s.k === 'goed' ? 'gewonnen' : s.k === 'fout' ? 'verloren' : 'push'} · odd ${fmtNl(s.odd, 2)} · ${fmtPL(s.winst)}`;
+  p.className = 'res-preview ' + plClass(s.winst);
+}
+async function bewaarCombiDlg(ev) {
+  ev.preventDefault();
+  await bewaarCombiWijz(leesCombiDlg(), `${COMBI_EDIT.naam} aangepast`);
+}
+async function bewaarCombiWijz(wijz, wat) {
+  const ri = repoInfo();
+  if (!ri) { $('c-fout').textContent = 'Repo niet af te leiden uit de URL.'; return; }
+  let token = opslagLees(TOKEN_SLEUTEL);
+  if (!token) { vraagToken(); token = opslagLees(TOKEN_SLEUTEL); if (!token) return; }
+  const knop = $('c-submit'); knop.disabled = true; knop.textContent = 'Opslaan…';
+  try {
+    // nieuwste versie van GitHub (de server kan net uitslagen hebben toegevoegd)
+    const vers = (await laadViaApi('combi_picks.json')) || COMBI;
+    if (!pasCombiToe(vers, COMBI_EDIT, wijz)) throw new Error('combi niet gevonden in het bestand');
+    vers.bijgewerkt = new Date().toISOString();
+    await schrijfBestand(ri, token, 'combi_picks.json', JSON.stringify(vers, null, 2),
+                         `Combi picks: ${wat} via de site`);
+    COMBI = vers;
+    $('combi-dlg').close();
+    zetStatus(`${wat} en opgeslagen. De server neemt het over bij de volgende afrekening.`, 'ok');
+    COMBI_EDIT = null;
+    renderCombi();
+  } catch (e) {
+    $('c-fout').textContent = 'Opslaan mislukt: ' + e.message;
+  } finally { knop.disabled = false; knop.textContent = 'Opslaan'; }
+}
+async function verwijderCombiDlg() {
+  if (!COMBI_EDIT) return;
+  if (!confirm(`${COMBI_EDIT.naam} verwijderen? Hij verdwijnt van de site, uit de historie en uit alle totalen.`)) return;
+  const at = new Date().toISOString();
+  const wijz = leesCombiDlg();
+  wijz.combi = Object.assign({}, wijz.combi, { verwijderd: true, at });
+  await bewaarCombiWijz(wijz, `${COMBI_EDIT.naam} verwijderd`);
+}
+if (BEHEER) {
+  $('c-delete').onclick = verwijderCombiDlg;
+  $('combi-form').addEventListener('submit', bewaarCombiDlg);
+  $('combi-form').addEventListener('input', combiDlgPreview);
+  $('combi-form').addEventListener('change', combiDlgPreview);
+  $('c-cancel').onclick = () => { $('combi-dlg').close(); COMBI_EDIT = null; };
 }
 
 // render() en renderEmpty() van de week-weergave kennen het hoofdtabblad niet;
