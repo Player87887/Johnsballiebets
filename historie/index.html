@@ -845,14 +845,33 @@ let COMBIS=null;
 async function laadCombis(){
   try{ const r=await fetch('../picks/combi_picks.json',{cache:'no-store'}); if(r.ok) COMBIS=await r.json(); }catch(e){}
 }
+// Handmatige correcties uit de beheer-modus (zelfde rekenregels als de server)
+function gNl(v){ const x=parseFloat(String(v??'').replace(',','.')); return isFinite(x)?x:null; }
+function legEff(l){ const h=l.handmatig||{}, r=l.resultaat||{}; const odd=gNl(h.odd)||+l.book_odd;
+  return h.gf?{gf:h.gf,odd,uitslag:h.uitslag||r.uitslag||'',hand:true,notitie:h.notitie||''}:{gf:r.gf||null,odd,uitslag:r.uitslag||'',hand:gNl(h.odd)!=null,notitie:''}; }
+function combiEff(c,legs){
+  const h=c.handmatig||{}, inz=+c.inzet||0, e=c.legs.map(i=>legs[i]?legEff(legs[i]):{gf:null,odd:1});
+  const hand=!!h.gf||e.some(x=>x.hand); if(!hand) return c.resultaat||null;
+  const prod=f=>Math.round(e.filter(f).reduce((t,x)=>t*(x.odd||1),1)*100)/100;
+  if(h.gf==='M'){ const odd=prod(x=>x.gf!=='P'&&x.gf!=='V'), fx=gNl(h.factor), f=fx==null?1:Math.max(0,fx), winst=Math.round((inz*odd*f-inz)*100)/100;
+    return {gf:winst>0?'G':winst<0?'F':'P',odd,winst,factor:f,handmatig:true,notitie:h.notitie||''}; }
+  if(h.gf){ const odd=h.gf==='G'?prod(x=>x.gf!=='P'&&x.gf!=='V'):prod(()=>true); const w=gNl(h.winst);
+    const winst=w!=null?w:h.gf==='G'?Math.round(inz*(odd-1)*100)/100:h.gf==='F'?-inz:0;
+    const gf=h.gf==='C'?(winst>0?'G':winst<0?'F':'P'):h.gf;
+    return {gf,odd:h.gf==='C'&&inz?Math.round((inz+winst)/inz*100)/100:odd,winst,handmatig:true,cashout:h.gf==='C',notitie:h.notitie||''}; }
+  if(e.some(x=>x.gf==='F')) return {gf:'F',odd:prod(()=>true),winst:-inz,handmatig:true};
+  if(e.length&&e.every(x=>['G','P','V'].includes(x.gf))){ const odd=prod(x=>x.gf==='G'), gf=e.some(x=>x.gf==='G')?'G':'P';
+    return {gf,odd,winst:gf==='G'?Math.round(inz*(odd-1)*100)/100:0,handmatig:true}; }
+  return null;
+}
 function combiRijen(){
   const uit=[];
   ((COMBIS&&COMBIS.weken)||[]).forEach(w=>{
     const legs=Object.fromEntries((w.legs||[]).map(l=>[l.id,l]));
-    (w.combis||[]).forEach(c=>{
+    (w.combis||[]).filter(c=>!((c.handmatig||{}).verwijderd)&&!['Middel','Hoge odd'].includes(c.naam)).forEach(c=>{
       const ll=c.legs.map(i=>legs[i]).filter(Boolean);
       const laatste=ll.map(l=>l.match_date||'').sort().pop()||w.gemaakt;
-      uit.push({week:w.picks_bestand||'',c,legs:ll,dt:new Date(laatste),r:c.resultaat||null});
+      uit.push({week:w.picks_bestand||'',c,legs:ll,dt:new Date(laatste),r:combiEff(c,legs)});
     });
   });
   return uit.sort((a,b)=>b.dt-a.dt);
@@ -871,8 +890,10 @@ async function renderCombis(){
   const st=combiStats(rijen);
   // legs: trefkans t.o.v. wat het model verwachtte
   const alleLegs=new Map(); rijen.forEach(x=>x.legs.forEach(l=>alleLegs.set(x.week+'|'+l.id,l)));
-  const legsAf=[...alleLegs.values()].filter(l=>l.resultaat&&(l.resultaat.gf==='G'||l.resultaat.gf==='F'));
-  const legG=legsAf.filter(l=>l.resultaat.gf==='G').length, legVerw=legsAf.reduce((t,l)=>t+(+l.model_prob||0),0);
+  const legsAf=[...alleLegs.values()].filter(l=>['G','F'].includes(legEff(l).gf));
+  const legG=legsAf.filter(l=>legEff(l).gf==='G').length, legVerw=legsAf.reduce((t,l)=>t+(+l.model_prob||0),0);
+  const RIS={'Kort & veilig':1,'Lang & veilig':2,'Kort & scherp':3,'Lang & middel':4,'Mega':5};
+  rijen.forEach(x=>{ if(RIS[x.c.naam]) x.c.risico=RIS[x.c.naam]; });
   const namen=[...new Map(rijen.map(x=>[x.c.naam,x.c.risico??0])).entries()].sort((a,b)=>a[1]-b[1]).map(e=>e[0]);
   const perNaam=namen.map(n=>({n,r:(rijen.find(x=>x.c.naam===n)||{}).c?.risico,u:(rijen.find(x=>x.c.naam===n)||{}).c?.uitleg,s:combiStats(rijen.filter(x=>x.c.naam===n))})).filter(x=>x.s.n||x.s.open);
   let html=`<p class="cb-note">Papieren bets met een vaste inzet. Ze tellen niet mee in je bankroll of in de totalen van Overzicht en Analyse.</p>
@@ -886,14 +907,14 @@ async function renderCombis(){
     html+=`<div class="card"><div class="card-head"><h3>Per categorie</h3></div><table><thead><tr><th class="l">Categorie</th><th>Risico</th><th>Afgerond</th><th>Gewonnen</th><th>Model verwachtte</th><th>Winst</th><th>ROI</th></tr></thead><tbody>${
       perNaam.map(x=>`<tr><td class="l" title="${escH(x.u||'')}">${escH(x.n)}</td><td>${x.r?'●'.repeat(x.r):'—'}</td><td>${x.s.n}${x.s.open?` <span style="color:var(--ink-faint)">(+${x.s.open} open)</span>`:''}</td><td>${x.s.g}</td><td>${num(x.s.verwacht,1)}</td><td class="${cls(x.s.winst)}">${eurSigned(x.s.winst)}</td><td class="${cls(x.s.roi)}">${x.s.roi==null?'—':pct(x.s.roi,1)}</td></tr>`).join('')}</tbody></table></div>`;
   }
-  const legRegel=l=>{ const r=l.resultaat||{}; const k=r.gf==='G'?'g':r.gf==='F'?'f':'o';
-    return `<span class="${k}">${r.gf==='G'?'✓':r.gf==='F'?'✗':r.gf==='P'?'=':'·'} ${escH(l.home)} – ${escH(l.away)}: ${escH(l.label)} @ ${num(+l.book_odd,2)}${r.uitslag?' ('+escH(r.uitslag)+')':''}</span>`; };
+  const legRegel=l=>{ const r=legEff(l); const k=r.gf==='G'?'g':r.gf==='F'?'f':'o';
+    return `<span class="${k}">${r.gf==='G'?'✓':r.gf==='F'?'✗':r.gf==='P'||r.gf==='V'?'=':'·'} ${escH(l.home)} – ${escH(l.away)}: ${escH(l.label)} @ ${num(r.odd,2)}${r.uitslag?' ('+escH(r.uitslag)+')':''}${r.gf==='V'?' (vervalt)':''}${r.hand?' · <i>'+escH(r.notitie||'handmatig')+'</i>':''}</span>`; };
   html+=`<div class="card"><div class="card-head"><h3>Alle combi's</h3></div><table><thead><tr><th class="l">Datum</th><th class="l">Combi</th><th class="l">Legs</th><th>Odd</th><th>Inzet</th><th>Uitslag</th><th>Winst</th></tr></thead><tbody>${
     rijen.map(x=>{ const r=x.r; return `<tr><td class="l">${isNaN(x.dt)?'—':x.dt.toLocaleDateString('nl-NL',{day:'numeric',month:'short'})}</td>
       <td class="l">${escH(x.c.naam)}<div class="cb-legs"><span class="o">${escH(x.week.replace(/\.json$/,''))}</span></div></td>
       <td class="l"><div class="cb-legs">${x.legs.map(legRegel).join('')}</div></td>
       <td>${num(r&&r.odd?+r.odd:+x.c.odd,2)}</td><td>${eur(+x.c.inzet)}</td>
-      <td>${r&&r.gf?(r.gf==='G'?'gewonnen':r.gf==='F'?'verloren':'push'):'open'}</td>
+      <td>${r&&r.gf?(r.factor!=null&&r.factor!==1?r.factor+'× goed · ':'')+(r.cashout?'cash-out':r.gf==='G'?'gewonnen':r.gf==='F'?'verloren':'push')+(r.handmatig&&(x.c.handmatig||{}).gf?' ✎':''):'open'}${r&&r.notitie?`<div class="cb-legs"><span class="o">${escH(r.notitie)}</span></div>`:''}</td>
       <td class="${r&&r.gf?cls(+r.winst):''}">${r&&r.gf?eurSigned(+r.winst):'—'}</td></tr>`; }).join('')}</tbody></table></div>`;
   sec.innerHTML=html;
 }
