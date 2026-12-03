@@ -292,6 +292,76 @@
   .onderbouwing[open] summary::before { content:"▾ "; }
   .onderbouwing ul { list-style:none; margin-top:4px; font-size:12px; color:var(--ink-dim); display:flex; flex-direction:column; gap:2px; }
   .onderbouwing .orig { color:var(--warn); }
+
+  /* ── opsplitsen ─────────────────────────────────────────────────────── */
+  .sp-wrap { max-width:980px; }
+  .sp-paneel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:14px 0; }
+  .sp-rij { display:flex; flex-wrap:wrap; gap:12px; }
+  .sp-fld { display:flex; flex-direction:column; gap:4px; font-family:var(--mono); font-size:10.5px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:.4px; }
+  .sp-fld select, .sp-in { background:var(--bg); color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:7px 9px; font-family:var(--mono); font-size:13px; text-transform:none; letter-spacing:0; }
+  .sp-fld select { min-width:200px; }
+  .sp-in:focus, .sp-fld select:focus { outline:none; border-color:var(--signal); }
+  .sp-odd { width:74px; } .sp-team { width:110px; } .sp-wide { flex:1; min-width:140px; }
+  .sp-uitleg { font-size:12.5px; color:var(--ink-dim); margin:12px 0 6px; }
+  .sp-leg { border-top:1px solid var(--line-soft); padding:10px 0; }
+  .sp-leg-kop { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .sp-leg .nr { font-family:var(--mono); font-size:11px; color:var(--ink-faint); width:22px; height:22px; border-radius:50%; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; flex:none; }
+  .sp-leg.dk .nr { border-color:var(--signal); color:var(--signal); }
+  .sp-naam { display:flex; flex-direction:column; min-width:0; }
+  .sp-naam b { font-size:14px; } .sp-naam span { font-size:12.5px; color:var(--ink-dim); }
+  .sp-leg-odds { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin:8px 0 0 32px; font-family:var(--mono); font-size:11.5px; color:var(--ink-dim); }
+  .sp-leg-odds label { display:flex; align-items:center; gap:6px; }
+  .sp-wx { display:flex; flex-wrap:wrap; gap:12px; } .sp-wx.uit { opacity:.35; }
+  .sp-check input { accent-color:var(--signal); }
+  .sp-x { margin-left:auto; background:none; border:1px solid var(--line); color:var(--ink-faint); border-radius:6px; cursor:pointer; padding:3px 8px; }
+  .sp-x:hover { color:var(--neg); border-color:var(--neg); }
+  .sp-knoppen, .sp-acties { display:flex; gap:10px; align-items:center; margin-top:10px; flex-wrap:wrap; }
+  .sp-knop { background:var(--panel-2); color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:7px 12px; font-family:var(--sans); font-size:13px; font-weight:600; cursor:pointer; }
+  .sp-knop:hover { border-color:var(--signal); color:var(--signal); }
+  .sp-teller { font-family:var(--mono); font-size:11.5px; color:var(--ink-dim); }
+  .sp-fout { background:rgba(224,85,107,.08); border:1px solid rgba(224,85,107,.4); color:var(--ink); border-radius:10px; padding:10px 14px; font-size:13px; margin:10px 0; }
+  .sp-samenvatting { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin:6px 0 10px; }
+  .sp-samenvatting > div { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 14px; display:flex; flex-direction:column; gap:2px; }
+  .sp-samenvatting small { font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:.5px; color:var(--ink-faint); }
+  .sp-samenvatting b { font-size:20px; font-weight:800; font-variant-numeric:tabular-nums; }
+  .sp-samenvatting span { font-family:var(--mono); font-size:11px; color:var(--ink-dim); }
+  .sp-noot { font-size:12.5px; color:var(--ink-dim); margin:4px 0 8px; }
+  .sp-tabel { background:var(--panel); border:1px solid var(--line); border-radius:12px; margin-top:10px; overflow:hidden; }
+  .sp-th, .sp-tr { display:grid; grid-template-columns:34px minmax(0,1fr) 70px 82px 96px 28px; gap:10px; align-items:center; padding:9px 14px; }
+  .sp-th { font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:.5px; color:var(--ink-faint); border-bottom:1px solid var(--line); }
+  .sp-tr { border-top:1px solid var(--line-soft); cursor:pointer; font-size:13px; }
+  .sp-tr:hover { background:var(--panel-2); }
+  .sp-tr.gepl { opacity:.45; } .sp-tr.gepl .sp-keuzes { text-decoration:line-through; }
+  .sp-tr.klein .sp-inz { color:var(--neg); }
+  .sp-tr input { accent-color:var(--signal); width:16px; height:16px; }
+  .sp-nr { font-family:var(--mono); color:var(--ink-faint); font-size:11.5px; }
+  .sp-keuzes { display:flex; flex-wrap:wrap; gap:5px; }
+  .sp-k { font-size:11.5px; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:2px 7px; }
+  .sp-k.w { border-color:rgba(41,224,160,.5); color:var(--signal); } .sp-k.x { border-color:rgba(240,162,75,.5); color:var(--warn); }
+  .sp-num { font-family:var(--mono); text-align:right; font-variant-numeric:tabular-nums; }
+  .sp-inz { font-weight:700; }
+  @media (max-width:640px) {
+    .sp-th { display:none; }
+    .sp-tr { grid-template-columns:28px 1fr auto 24px; grid-template-areas:"nr k k c" "nr o i c"; row-gap:4px; }
+    .sp-tr .sp-nr { grid-area:nr; } .sp-tr .sp-keuzes { grid-area:k; } .sp-tr input { grid-area:c; }
+    .sp-tr .sp-num:nth-of-type(3) { grid-area:o; text-align:left; } .sp-tr .sp-inz { grid-area:i; }
+    .sp-tr .sp-num:nth-of-type(5) { display:none; }
+    .sp-leg-odds { margin-left:0; }
+  }
+  /* ── reserve-legs onderaan de combi's ───────────────────────────────── */
+  .reserve-blok { margin-top:22px; }
+  .reserve-blok > h3 { font-family:var(--mono); font-size:10.5px; letter-spacing:.6px; text-transform:uppercase; color:var(--ink-faint); font-weight:600; margin-bottom:6px; }
+  .reserve-blok .reserve-uitleg { font-size:12.5px; color:var(--ink-dim); margin-bottom:10px; }
+  .reserve-item { background:var(--panel); border:1px solid var(--line); border-radius:12px; margin-bottom:8px; overflow:hidden; max-width:720px; }
+  .reserve-item > summary { list-style:none; cursor:pointer; display:grid; grid-template-columns:16px minmax(0,1fr) auto; gap:10px; align-items:center; padding:11px 16px; }
+  .reserve-item > summary::-webkit-details-marker { display:none; }
+  .reserve-item > summary::before { content:"▸"; color:var(--ink-faint); font-size:12px; }
+  .reserve-item[open] > summary::before { content:"▾"; color:var(--signal); }
+  .reserve-item > summary:hover { background:var(--panel-2); }
+  .reserve-item .r-wed { font-weight:700; font-size:14px; }
+  .reserve-item .r-pick { font-size:13px; color:var(--ink-dim); display:block; margin-top:2px; }
+  .reserve-item .r-odd { font-family:var(--mono); font-weight:700; }
+  .reserve-item .dk-pick { border-top:1px solid var(--line-soft); }
   .risico { font-family:var(--mono); font-size:11px; color:var(--warn); letter-spacing:1px; margin-left:6px; }
   .papierlabel { font-family:var(--mono); font-size:10px; color:var(--ink-faint); border:1px dashed var(--line); padding:2px 8px; border-radius:20px; }
 
@@ -1724,9 +1794,10 @@ function kiesHoofdtab() {
   if (location.hash.toLowerCase().includes('daily')) return 'daily';
   if (location.hash.toLowerCase().includes('week')) return 'week';
   if (location.hash.toLowerCase().includes('combi')) return 'combi';
+  if (location.hash.toLowerCase().includes('split')) return 'split';
   if (BEHEER) return 'week';
   let bewaard = null; try { bewaard = sessionStorage.getItem(HOOFDTAB_SLEUTEL); } catch(e) {}
-  if (bewaard === 'daily' || bewaard === 'week' || bewaard === 'combi') return bewaard;
+  if (['daily', 'week', 'combi', 'split'].includes(bewaard)) return bewaard;
   const v = vandaagIso();
   return dailyDagen().some(d => d.datum >= v) ? 'daily' : 'week';
 }
@@ -1739,6 +1810,7 @@ function hoofdtabsHTML() {
       <button class="hoofdtab ${HOOFDTAB === 'daily' ? 'active' : ''}" data-hoofdtab="daily" type="button"><span class="ster">★</span> Daily picks<span class="cnt">${nDaily}</span></button>
       <button class="hoofdtab ${HOOFDTAB === 'week' ? 'active' : ''}" data-hoofdtab="week" type="button">Deze week<span class="cnt">${nWeek}</span></button>
       <button class="hoofdtab ${HOOFDTAB === 'combi' ? 'active' : ''}" data-hoofdtab="combi" type="button"><span class="ster">◆</span> Combi Picks<span class="cnt">${nCombi()}</span></button>
+      <button class="hoofdtab ${HOOFDTAB === 'split' ? 'active' : ''}" data-hoofdtab="split" type="button"><span class="ster">⑂</span> Opsplitsen</button>
     </nav>`;
 }
 function koppelHoofdtabs() {
@@ -1751,10 +1823,11 @@ function koppelHoofdtabs() {
     };
   });
   const sub = document.getElementById('sub-label');
-  if (sub) sub.textContent = HOOFDTAB === 'daily' ? '● daily picks' : HOOFDTAB === 'combi' ? '● combi picks' : '● deze week';
+  if (sub) sub.textContent = HOOFDTAB === 'daily' ? '● daily picks' : HOOFDTAB === 'combi' ? '● combi picks' : HOOFDTAB === 'split' ? '● opsplitsen' : '● deze week';
 }
 function tekenAlles() {
-  if (HOOFDTAB === 'combi') renderCombi();
+  if (HOOFDTAB === 'split') renderSplit();
+  else if (HOOFDTAB === 'combi') renderCombi();
   else if (HOOFDTAB === 'daily') renderDaily();
   else if (DATA && DATA.bets && DATA.bets.length) render();
   else renderEmpty();
@@ -2046,11 +2119,10 @@ function renderCombi() {
       `<div class="recap-rij"><span class="w"><b>${esc(n)}</b> · ${k.g}/${k.n}</span><span class="u ${k.winst > 0 ? 'goed' : k.winst < 0 ? 'fout' : 'open'}">${fmtPL(k.winst)}</span></div>`).join('')}</div>`;
   }
   const reserve = (w.legs || []).filter(l => l.reserve);
-  if (reserve.length) {
-    zij += `<div class="zijblok"><h3>Ook onderbouwd, niet in een combi</h3>${reserve.map(l =>
-      `<div class="recap-rij"><span class="w"><b>${esc(l.home)} – ${esc(l.away)}</b> · ${esc(l.label)}</span><span class="u open">${(+l.book_odd).toFixed(2)}</span></div>`).join('')}</div>`;
-  }
-  html += `<div class="daily-grid"><div>${intro}${kaarten || '<div class="empty"><p>Deze week geen combi binnen de odd-grenzen.</p></div>'}</div><div class="zijkolom">${zij}</div></div>`;
+  const reserveHTML = reserve.length ? `<div class="reserve-blok"><h3>Ook onderbouwd, niet in een combi (${reserve.length})</h3>
+      <p class="reserve-uitleg">Legs die door alle filters kwamen maar net niet in een combi pasten. Klik op een wedstrijd voor de details en 'waarom deze leg'.</p>
+      ${reserve.map((l, i) => `<details class="reserve-item"><summary><span><span class="r-wed">${esc(l.home)} – ${esc(l.away)}</span><span class="r-pick">${esc(l.label)} · ${esc(l.league_label || l.league || '')} · ${esc(fmtDate(l.match_date))}</span></span><span class="r-odd">${(legEff(l).odd || +l.book_odd).toFixed(2)}</span></summary>${combiLegHTML(l, i).replace('<details class="onderbouwing">', '<details class="onderbouwing" open>')}</details>`).join('')}</div>` : '';
+  html += `<div class="daily-grid"><div>${intro}${kaarten || '<div class="empty"><p>Deze week geen combi binnen de odd-grenzen.</p></div>'}${reserveHTML}</div><div class="zijkolom">${zij}</div></div>`;
   main.innerHTML = html;
   document.getElementById('upd').textContent = fmtUpd(COMBI.bijgewerkt);
   document.getElementById('cnt').textContent = zCombis(w).length;
@@ -2177,17 +2249,240 @@ if (BEHEER) {
   $('c-cancel').onclick = () => { $('combi-dlg').close(); COMBI_EDIT = null; };
 }
 
+
+// ═════════════════════════════════════════════════════════════════════════
+//  OPSPLITSEN — vierde hoofdtabblad
+// ═════════════════════════════════════════════════════════════════════════
+// Splitst elke dubbele kans in een combi in twee losse uitkomsten ('ploeg wint'
+// + 'gelijk'), zodat je bij bet365 de early payout (2 goals voorsprong) op de
+// winst-bets meepakt. Met k gesplitste legs krijg je 2^k aparte combi's.
+// Inzet per combi ∝ 1/odd: elke combi keert (bijna) hetzelfde uit, wat er ook
+// gebeurt. Bedragen in centen, afgerond op de gekozen stap; de afrondingsrest
+// gaat naar de combi's die het dichtst bij de volgende stap zaten, zodat de
+// som exact je totale inzet is.
+let SPLIT = null;          // { bron, legs:[…], inzet, stap, min, geplaatst:{} }
+const SPLIT_MAX_K = 6;     // 2^6 = 64 combi's
+
+function splitBronnen() {
+  const weken = combiWeken();
+  if (!weken.length) return [];
+  const idx = (COMBI_WEEK == null || COMBI_WEEK >= weken.length) ? weken.length - 1 : COMBI_WEEK;
+  const w = weken[idx];
+  return zCombis(w).map(c => ({ id: 'c:' + c.naam, naam: c.naam, c, w }));
+}
+function splitLegVan(l) {
+  const dk = l.type === 'DK' || /^DK/i.test(l.market || '');
+  const team = l.kant === 'away' ? l.away : l.home;
+  const so = l.split_odds || {};
+  return {
+    wed: `${l.home} – ${l.away}`, label: l.label || l.market || '', datum: l.match_date || null,
+    odd: legEff(l).odd || null, dk, team: dk ? team : '',
+    w: so.W ? +so.W : null, x: so.X ? +so.X : null, split: dk && !!(so.W && so.X),
+  };
+}
+function splitNieuw(bronId) {
+  const b = splitBronnen().find(x => x.id === bronId);
+  if (!b) return { bron: 'eigen', legs: [], inzet: 10, stap: 0.01, min: 0.10, geplaatst: {} };
+  const legs = Object.fromEntries((b.w.legs || []).map(l => [l.id, l]));
+  return { bron: bronId, legs: b.c.legs.map(id => legs[id]).filter(Boolean).map(splitLegVan),
+           inzet: +b.c.inzet || 10, stap: 0.01, min: 0.10, geplaatst: {} };
+}
+function getalIn(v) { const x = parseFloat(String(v ?? '').replace(',', '.')); return isFinite(x) && x > 0 ? x : null; }
+function euro(c) { return '€' + (c / 100).toLocaleString('nl-NL', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+
+// Verdeel 'totaalCent' over gewichten in stappen van 'stapCent' (som klopt exact)
+function verdeelCenten(totaalCent, gewichten, stapCent) {
+  const som = gewichten.reduce((t, g) => t + g, 0);
+  const stappen = Math.floor(totaalCent / stapCent);
+  const ruw = gewichten.map(g => stappen * g / som);
+  const basis = ruw.map(r => Math.floor(r + 1e-9));
+  let rest = stappen - basis.reduce((t, b) => t + b, 0);
+  ruw.map((r, i) => [r - basis[i], i]).sort((a, b) => b[0] - a[0]).forEach(([, i]) => { if (rest > 0) { basis[i]++; rest--; } });
+  return { inzet: basis.map(b => b * stapCent), over: totaalCent - stappen * stapCent };
+}
+
+function splitBereken() {
+  const S = SPLIT;
+  const fouten = [];
+  const opties = S.legs.map((l, i) => {
+    if (l.dk && l.split) {
+      if (!getalIn(l.w) || !getalIn(l.x)) fouten.push(`Leg ${i + 1}: vul de odd voor "${l.team || 'ploeg'} wint" én "gelijk" in.`);
+      return [{ t: `${l.team || 'Ploeg'} wint`, o: getalIn(l.w), kort: 'W' }, { t: 'Gelijk', o: getalIn(l.x), kort: 'X' }];
+    }
+    if (!getalIn(l.odd)) fouten.push(`Leg ${i + 1}: vul een odd in.`);
+    return [{ t: l.label, o: getalIn(l.odd), kort: '' }];
+  });
+  const k = S.legs.filter(l => l.dk && l.split).length;
+  if (!S.legs.length) fouten.push('Nog geen legs.');
+  if (k > SPLIT_MAX_K) fouten.push(`Maximaal ${SPLIT_MAX_K} dubbele kansen opsplitsen (${2 ** SPLIT_MAX_K} bets).`);
+  const inzetC = Math.round((getalIn(S.inzet) || 0) * 100), stapC = Math.max(1, Math.round(S.stap * 100)), minC = Math.round((S.min || 0) * 100);
+  if (!inzetC) fouten.push('Vul een totale inzet in.');
+  if (fouten.length) return { fouten, k };
+  // alle combinaties (cartesisch product)
+  let combos = [[]];
+  opties.forEach(opts => { combos = combos.flatMap(c => opts.map(o => c.concat([o]))); });
+  const bets = combos.map(c => ({ keuzes: c, odd: c.reduce((t, o) => t * o.o, 1) }));
+  const { inzet, over } = verdeelCenten(inzetC, bets.map(b => 1 / b.odd), stapC);
+  bets.forEach((b, i) => { b.inzet = inzet[i]; b.uit = inzet[i] * b.odd; });
+  const sumInv = bets.reduce((t, b) => t + 1 / b.odd, 0);
+  const effOdd = 1 / sumInv;                                   // 'echte' odd van het geheel
+  const nietGesplitst = S.legs.reduce((t, l) => t * (getalIn(l.odd) || NaN), 1);   // met de DK-odds
+  const uits = bets.map(b => b.uit);
+  const teKlein = bets.filter(b => b.inzet < minC).length;
+  return { fouten: [], k, bets, effOdd, nietGesplitst, inzetC: inzetC - over, over, minC, teKlein,
+           uitMin: Math.min(...uits), uitMax: Math.max(...uits) };
+}
+
+function splitControlsHTML() {
+  const S = SPLIT, bronnen = splitBronnen();
+  const opties = bronnen.map(b => `<option value="${esc(b.id)}" ${S.bron === b.id ? 'selected' : ''}>Combi pick: ${esc(b.naam)}</option>`).join('')
+    + `<option value="eigen" ${S.bron === 'eigen' ? 'selected' : ''}>Eigen combi (zelf invullen)</option>`;
+  const legRij = (l, i) => `<div class="sp-leg ${l.dk ? 'dk' : ''}">
+      <div class="sp-leg-kop">
+        <span class="nr">${i + 1}</span>
+        ${S.bron === 'eigen'
+          ? `<input class="sp-in sp-wide" data-leg="${i}" data-veld="wed" value="${esc(l.wed)}" placeholder="Wedstrijd, bv. PSV – Ajax">
+             <input class="sp-in sp-wide" data-leg="${i}" data-veld="label" value="${esc(l.label)}" placeholder="${l.dk ? 'bv. PSV of gelijk (1X)' : 'bv. Over 1.5'}">`
+          : `<div class="sp-naam"><b>${esc(l.wed)}</b><span>${esc(l.label)}${l.datum ? ' · ' + esc(fmtDate(l.datum)) : ''}</span></div>`}
+        ${S.bron === 'eigen' ? `<button type="button" class="sp-x" data-weg="${i}" title="Leg verwijderen">✕</button>` : ''}
+      </div>
+      <div class="sp-leg-odds">
+        <label>${l.dk ? 'DK-odd' : 'odd'} <input class="sp-in sp-odd" inputmode="decimal" data-leg="${i}" data-veld="odd" value="${l.odd ? (+l.odd).toFixed(2) : ''}"></label>
+        ${l.dk ? `<label class="sp-check"><input type="checkbox" data-leg="${i}" data-veld="split" ${l.split ? 'checked' : ''}> opsplitsen</label>
+          <span class="sp-wx ${l.split ? '' : 'uit'}">
+            ${S.bron === 'eigen' ? `<label>ploeg <input class="sp-in sp-team" data-leg="${i}" data-veld="team" value="${esc(l.team)}" placeholder="PSV"></label>` : ''}
+            <label>${esc(l.team || 'ploeg')} wint <input class="sp-in sp-odd" inputmode="decimal" data-leg="${i}" data-veld="w" value="${l.w ? (+l.w).toFixed(2) : ''}"></label>
+            <label>gelijk <input class="sp-in sp-odd" inputmode="decimal" data-leg="${i}" data-veld="x" value="${l.x ? (+l.x).toFixed(2) : ''}"></label>
+          </span>` : ''}
+      </div>
+    </div>`;
+  return `<div class="sp-paneel">
+      <div class="sp-rij">
+        <label class="sp-fld">Combi <select id="sp-bron">${opties}</select></label>
+        <label class="sp-fld">Totale inzet (€) <input class="sp-in" id="sp-inzet" inputmode="decimal" value="${String(S.inzet).replace('.', ',')}"></label>
+        <label class="sp-fld">Afronden op <select id="sp-stap">${[0.01, 0.05, 0.10, 0.50, 1].map(v => `<option value="${v}" ${S.stap === v ? 'selected' : ''}>€${v.toFixed(2).replace('.', ',')}</option>`).join('')}</select></label>
+        <label class="sp-fld">Min. inzet per bet (€) <input class="sp-in" id="sp-min" inputmode="decimal" value="${String(S.min).replace('.', ',')}"></label>
+      </div>
+      <p class="sp-uitleg">Odds staan klaar van de radar; pas ze aan naar wat jouw bookie nu geeft. Vink per dubbele kans aan of je hem wilt opsplitsen — elke gesplitste leg verdubbelt het aantal bets.</p>
+      <div id="sp-legs">${S.legs.map(legRij).join('')}</div>
+      ${S.bron === 'eigen' ? `<div class="sp-knoppen"><button type="button" class="sp-knop" id="sp-add">+ leg</button><button type="button" class="sp-knop" id="sp-add-dk">+ dubbele kans</button></div>` : ''}
+    </div>`;
+}
+
+function splitResultaatHTML() {
+  const r = splitBereken();
+  if (r.fouten.length) return `<div class="sp-fout">${r.fouten.map(f => `<div>⚠ ${esc(f)}</div>`).join('')}</div>`;
+  const S = SPLIT;
+  const nGepl = r.bets.filter((b, i) => S.geplaatst[i]).length;
+  const winst = r.uitMin - r.inzetC;
+  let html = `<div class="sp-samenvatting">
+      <div><small>bets</small><b>${r.bets.length}</b><span>${r.k} DK gesplitst</span></div>
+      <div><small>totale inzet</small><b>${euro(r.inzetC)}</b><span>${r.over ? 'rest ' + euro(r.over) + ' niet ingezet' : 'exact verdeeld'}</span></div>
+      <div><small>uitbetaling (1 bet raak)</small><b>${euro(Math.round(r.uitMin))}${Math.round(r.uitMax) !== Math.round(r.uitMin) ? ' – ' + euro(Math.round(r.uitMax)) : ''}</b><span>winst ${winst >= 0 ? '+' : '−'}${euro(Math.abs(Math.round(winst)))}</span></div>
+      <div><small>odd van het geheel</small><b>${fmtNl(r.effOdd, 2)}</b><span>${isFinite(r.nietGesplitst) ? 'als één combi met DK-odds: ' + fmtNl(r.nietGesplitst, 2) : ''}</span></div>
+    </div>`;
+  if (isFinite(r.nietGesplitst) && r.k) {
+    const vs = (r.effOdd / r.nietGesplitst - 1) * 100;
+    html += `<p class="sp-noot">${vs >= 0 ? 'Opsplitsen geeft ' + fmtNl(vs, 1) + '% meer uitbetaling dan de DK-odds' : 'Opsplitsen geeft ' + fmtNl(-vs, 1) + '% minder uitbetaling dan de DK-odds'} — plús de kans op early payout: gaat een ploeg 2 goals voor, dan is elke 'wint'-bet met die leg al binnen, en kan de 'gelijk'-bet daarnaast nog winnen.</p>`;
+  }
+  if (r.teKlein) html += `<div class="sp-fout"><div>⚠ ${r.teKlein} bet(s) onder de minimale inzet van ${euro(r.minC)}. Verhoog de totale inzet of splits minder dubbele kansen.</div></div>`;
+  html += `<div class="sp-acties"><button type="button" class="sp-knop" id="sp-kopieer">📋 Kopieer lijst</button>
+      <span class="sp-teller">${nGepl}/${r.bets.length} geplaatst</span>
+      ${nGepl ? '<button type="button" class="linkknop" id="sp-reset" style="margin:0">vinkjes wissen</button>' : ''}</div>
+    <div class="sp-tabel"><div class="sp-th"><span>#</span><span>uitkomsten</span><span>odd</span><span>inzet</span><span>uitbetaling</span><span>✓</span></div>`;
+  r.bets.forEach((b, i) => {
+    const keuzes = b.keuzes.map((o, j) => S.legs[j].dk && S.legs[j].split
+      ? `<span class="sp-k ${o.kort === 'W' ? 'w' : 'x'}">${esc(o.t)}</span>` : `<span class="sp-k">${esc(o.t)}</span>`).join('');
+    html += `<label class="sp-tr ${S.geplaatst[i] ? 'gepl' : ''} ${b.inzet < r.minC ? 'klein' : ''}">
+        <span class="sp-nr">${i + 1}</span><span class="sp-keuzes">${keuzes}</span>
+        <span class="sp-num">${fmtNl(b.odd, 2)}</span><span class="sp-num sp-inz">${euro(b.inzet)}</span>
+        <span class="sp-num">${euro(Math.round(b.uit))}</span>
+        <input type="checkbox" data-gepl="${i}" ${S.geplaatst[i] ? 'checked' : ''}></label>`;
+  });
+  return html + '</div>';
+}
+
+function splitTekst() {
+  const r = splitBereken(); if (r.fouten.length) return '';
+  const r2 = n => fmtNl(n, 2);
+  const kop = `Opgesplitste combi — ${r.bets.length} bets, totaal ${euro(r.inzetC)} (odd geheel ${r2(r.effOdd)})`;
+  return [kop, ...r.bets.map((b, i) => `${i + 1}. ${euro(b.inzet)} @ ${r2(b.odd)} — ${b.keuzes.map((o, j) =>
+    (SPLIT.legs[j].dk && SPLIT.legs[j].split ? `${SPLIT.legs[j].wed}: ${o.t}` : `${SPLIT.legs[j].wed}: ${o.t}`)).join(' + ')}`)].join('\n');
+}
+
+function renderSplit() {
+  const main = document.getElementById('main');
+  const bronnen = splitBronnen();
+  if (!SPLIT || (SPLIT.bron !== 'eigen' && !bronnen.some(b => b.id === SPLIT.bron))) {
+    const metDk = bronnen.find(b => b.c.legs.some(id => { const l = (b.w.legs || []).find(x => x.id === id); return l && (l.type === 'DK' || /^DK/i.test(l.market || '')); }));
+    SPLIT = splitNieuw((metDk || bronnen[0] || { id: 'eigen' }).id);
+  }
+  main.innerHTML = beheerBarHTML() + hoofdtabsHTML()
+    + `<div class="sp-wrap"><div class="combi-intro"><h2>Dubbele kansen opsplitsen</h2><ul>
+         <li>Elke dubbele kans wordt twee losse bets: de ploeg wint óf gelijk. Bij een combi met 3 dubbele kansen zijn dat 2 × 2 × 2 = 8 bets, bij 5 al 32.</li>
+         <li>De inzet wordt zo verdeeld dat elke bet ongeveer hetzelfde uitkeert — wat de uitslag ook wordt, je krijgt hetzelfde als bij één combi, maar de 'wint'-bets pakken de early payout mee.</li>
+         <li>Te veel werk? Vink bij een paar dubbele kansen 'opsplitsen' uit; die blijven dan gewoon een dubbele kans.</li></ul></div>
+       ${splitControlsHTML()}<div id="sp-res">${splitResultaatHTML()}</div></div>`;
+  document.getElementById('upd').textContent = COMBI ? fmtUpd(COMBI.bijgewerkt) : '';
+  koppelSplit();
+  koppelHoofdtabs();
+  koppelBeheer();
+}
+function splitHerteken() { const el = document.getElementById('sp-res'); if (el) { el.innerHTML = splitResultaatHTML(); koppelSplitRes(); } }
+function koppelSplit() {
+  const $$ = id => document.getElementById(id);
+  $$('sp-bron').onchange = e => { SPLIT = splitNieuw(e.target.value); renderSplit(); };
+  $$('sp-inzet').oninput = e => { SPLIT.inzet = getalIn(e.target.value) || 0; SPLIT.geplaatst = {}; splitHerteken(); };
+  $$('sp-stap').onchange = e => { SPLIT.stap = +e.target.value; SPLIT.geplaatst = {}; splitHerteken(); };
+  $$('sp-min').oninput = e => { SPLIT.min = getalIn(e.target.value) || 0; splitHerteken(); };
+  document.querySelectorAll('#sp-legs [data-leg]').forEach(inp => {
+    const ev = inp.type === 'checkbox' ? 'onchange' : 'oninput';
+    inp[ev] = () => {
+      const l = SPLIT.legs[+inp.dataset.leg], v = inp.dataset.veld;
+      if (inp.type === 'checkbox') { l[v] = inp.checked; inp.closest('.sp-leg').querySelector('.sp-wx').classList.toggle('uit', !inp.checked); }
+      else if (['odd', 'w', 'x'].includes(v)) l[v] = getalIn(inp.value);
+      else l[v] = inp.value;
+      // eigen DK zonder DK-odd: afleiden uit de losse odds
+      if (l.dk && (v === 'w' || v === 'x') && getalIn(l.w) && getalIn(l.x) && SPLIT.bron === 'eigen') {
+        const oddIn = inp.closest('.sp-leg').querySelector('[data-veld="odd"]');
+        if (!getalIn(oddIn.value) || oddIn.dataset.afgeleid) { l.odd = 1 / (1 / l.w + 1 / l.x); oddIn.value = l.odd.toFixed(2); oddIn.dataset.afgeleid = '1'; }
+      }
+      if (v === 'odd') delete inp.dataset.afgeleid;
+      SPLIT.geplaatst = {};
+      splitHerteken();
+    };
+  });
+  document.querySelectorAll('[data-weg]').forEach(b => b.onclick = () => { SPLIT.legs.splice(+b.dataset.weg, 1); renderSplit(); });
+  const add = (dk) => { SPLIT.legs.push({ wed: '', label: '', odd: null, dk, team: '', w: null, x: null, split: dk }); renderSplit(); };
+  if ($$('sp-add')) $$('sp-add').onclick = () => add(false);
+  if ($$('sp-add-dk')) $$('sp-add-dk').onclick = () => add(true);
+  koppelSplitRes();
+}
+function koppelSplitRes() {
+  document.querySelectorAll('[data-gepl]').forEach(c => c.onchange = () => { SPLIT.geplaatst[+c.dataset.gepl] = c.checked; splitHerteken(); });
+  const k = document.getElementById('sp-kopieer');
+  if (k) k.onclick = async () => {
+    const t = splitTekst();
+    try { await navigator.clipboard.writeText(t); k.textContent = '✓ Gekopieerd'; }
+    catch (e) { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); k.textContent = '✓ Gekopieerd'; } catch (e2) {} ta.remove(); }
+    setTimeout(() => { k.textContent = '📋 Kopieer lijst'; }, 1800);
+  };
+  const r = document.getElementById('sp-reset'); if (r) r.onclick = (e) => { e.preventDefault(); SPLIT.geplaatst = {}; splitHerteken(); };
+}
+
 // render() en renderEmpty() van de week-weergave kennen het hoofdtabblad niet;
 // hier krijgen ze het erbij, zonder de bestaande code te veranderen.
 const _renderWeek = render, _renderLeeg = renderEmpty;
 render = function () {
   if (HOOFDTAB === 'combi') { renderCombi(); return; }
+  if (HOOFDTAB === 'split') { renderSplit(); return; }
   if (HOOFDTAB === 'daily') { renderDaily(); return; }
   _renderWeek();
   voegHoofdtabsToe();
 };
 renderEmpty = function () {
   if (HOOFDTAB === 'combi') { renderCombi(); return; }
+  if (HOOFDTAB === 'split') { renderSplit(); return; }
   if (HOOFDTAB === 'daily') { renderDaily(); return; }
   _renderLeeg();
   voegHoofdtabsToe();
@@ -2214,6 +2509,7 @@ function voegHoofdtabsToe() {
   setInterval(async () => {
     await Promise.all([laadDaily(), laadCombi()]);
     if (HOOFDTAB === 'daily') renderDaily(); else if (HOOFDTAB === 'combi') renderCombi();
+    // 'split' bewust niet: dat zou je ingevulde odds en vinkjes wissen
   }, VERVERS_SECONDEN * 1000);
 })();
 
