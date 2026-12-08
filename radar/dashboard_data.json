@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:05:23.245690+00:00",
+  "generated_at": "2026-12-08T07:03:12.816058+00:00",
   "ev_threshold_pct": 5.0,
   "beslisregels": {
     "versie": 1,
@@ -8958,25 +8958,26 @@
                 }
               }
             }
-          }
+          },
+          "frozen": true
         },
         {
           "home": "Rayo Vallecano de Madrid",
           "away": "Athletic Club",
           "date": "2026-12-09T19:00:00Z",
-          "lambda_home": 1.089,
-          "lambda_away": 1.356,
-          "prob_home": 0.2839,
-          "prob_draw": 0.3039,
-          "prob_away": 0.4122,
+          "lambda_home": 1.078,
+          "lambda_away": 1.344,
+          "prob_home": 0.2832,
+          "prob_draw": 0.3055,
+          "prob_away": 0.4112,
           "bookmaker": "onexbet",
           "has_odds": false,
           "bets": [
             {
               "market": "1X2 Rayo Vallecano de Madrid",
               "type": "1X2",
-              "model_prob": 0.2839,
-              "fair_odd": 3.522,
+              "model_prob": 0.2832,
+              "fair_odd": 3.531,
               "book_odd": null,
               "ev_pct": null,
               "stake": 5,
@@ -8986,8 +8987,8 @@
             {
               "market": "1X2 Gelijkspel",
               "type": "1X2",
-              "model_prob": 0.3039,
-              "fair_odd": 3.29,
+              "model_prob": 0.3055,
+              "fair_odd": 3.273,
               "book_odd": null,
               "ev_pct": null,
               "stake": 5,
@@ -8997,8 +8998,8 @@
             {
               "market": "1X2 Athletic Club",
               "type": "1X2",
-              "model_prob": 0.4122,
-              "fair_odd": 2.426,
+              "model_prob": 0.4112,
+              "fair_odd": 2.432,
               "book_odd": null,
               "ev_pct": null,
               "stake": 5,
@@ -9008,8 +9009,8 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.7178,
-              "fair_odd": 1.393,
+              "model_prob": 0.713,
+              "fair_odd": 1.402,
               "book_odd": null,
               "ev_pct": null,
               "stake": 20,
@@ -9019,8 +9020,8 @@
             {
               "market": "O/U 1.5 Under",
               "type": "O/U",
-              "model_prob": 0.2822,
-              "fair_odd": 3.543,
+              "model_prob": 0.287,
+              "fair_odd": 3.485,
               "book_odd": null,
               "ev_pct": null,
               "stake": 5,
@@ -9030,8 +9031,8 @@
             {
               "market": "O/U 2.5 Over",
               "type": "O/U",
-              "model_prob": 0.4418,
-              "fair_odd": 2.263,
+              "model_prob": 0.436,
+              "fair_odd": 2.293,
               "book_odd": null,
               "ev_pct": null,
               "stake": 10,
@@ -9041,8 +9042,8 @@
             {
               "market": "O/U 2.5 Under",
               "type": "O/U",
-              "model_prob": 0.5582,
-              "fair_odd": 1.792,
+              "model_prob": 0.564,
+              "fair_odd": 1.773,
               "book_odd": null,
               "ev_pct": null,
               "stake": 15,
@@ -9052,8 +9053,8 @@
             {
               "market": "O/U 3.5 Over",
               "type": "O/U",
-              "model_prob": 0.2306,
-              "fair_odd": 4.336,
+              "model_prob": 0.2259,
+              "fair_odd": 4.427,
               "book_odd": null,
               "ev_pct": null,
               "stake": 5,
@@ -9063,8 +9064,8 @@
             {
               "market": "O/U 3.5 Under",
               "type": "O/U",
-              "model_prob": 0.7694,
-              "fair_odd": 1.3,
+              "model_prob": 0.7741,
+              "fair_odd": 1.292,
               "book_odd": null,
               "ev_pct": null,
               "stake": 20,
@@ -9074,19 +9075,19 @@
             {
               "market": "O/U 4.5 Over",
               "type": "O/U",
-              "model_prob": 0.1015,
-              "fair_odd": 9.85,
+              "model_prob": 0.0986,
+              "fair_odd": 10.137,
               "book_odd": null,
               "ev_pct": null,
-              "stake": 2.5,
+              "stake": 1.25,
               "recommended": false,
               "needs_odd": true
             },
             {
               "market": "O/U 4.5 Under",
               "type": "O/U",
-              "model_prob": 0.8985,
-              "fair_odd": 1.113,
+              "model_prob": 0.9014,
+              "fair_odd": 1.109,
               "book_odd": null,
               "ev_pct": null,
               "stake": 20,
@@ -9099,19 +9100,19 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.657,
+              "base": 1.672,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Rayo Vallecano de Madrid",
-                  "mult": 0.8226,
-                  "detail": "scoort thuis 1.36 per duel (comp.-gem. 1.66)"
+                  "mult": 0.8152,
+                  "detail": "scoort thuis 1.36 per duel (comp.-gem. 1.67)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Athletic Club",
-                  "mult": 0.8135,
-                  "detail": "incasseert uit 1.35 per duel (comp.-gem. 1.66)"
+                  "mult": 0.8062,
+                  "detail": "incasseert uit 1.35 per duel (comp.-gem. 1.67)"
                 },
                 {
                   "key": "home_adv",
@@ -9146,7 +9147,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 1.0322,
+                  "mult": 1.0316,
                   "detail": "aanval Rayo Vallecano de Madrid -0.00 · verdediging Athletic Club +0.04"
                 },
                 {
@@ -9166,19 +9167,19 @@
               }
             },
             "away": {
-              "base": 1.356,
+              "base": 1.368,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Athletic Club",
-                  "mult": 0.8481,
-                  "detail": "scoort uit 1.15 per duel (comp.-gem. 1.36)"
+                  "mult": 0.8406,
+                  "detail": "scoort uit 1.15 per duel (comp.-gem. 1.37)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Rayo Vallecano de Madrid",
-                  "mult": 1.0369,
-                  "detail": "incasseert thuis 1.41 per duel (comp.-gem. 1.36)"
+                  "mult": 1.0278,
+                  "detail": "incasseert thuis 1.41 per duel (comp.-gem. 1.37)"
                 },
                 {
                   "key": "form",
@@ -9226,35 +9227,35 @@
                 "explanation": "Niveau: dit seizoen weegt 63% na 14 duels (thuis + uit samen), 37% 2 seizoenen. Thuis/uit-verschil komt uit 2 seizoenen."
               }
             },
-            "league_avg_total": 3.013,
+            "league_avg_total": 3.04,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.2839,
+                "p": 0.2832,
                 "odd": null
               },
               "draw": {
-                "p": 0.3039,
+                "p": 0.3055,
                 "odd": null
               },
               "away": {
-                "p": 0.4122,
+                "p": 0.4112,
                 "odd": null
               }
             },
             "dc": {
               "1X": {
-                "p": 0.5878,
+                "p": 0.5888,
                 "odd": null
               },
               "X2": {
-                "p": 0.7161,
+                "p": 0.7168,
                 "odd": null
               },
               "12": {
-                "p": 0.6961,
+                "p": 0.6945,
                 "odd": null
               }
             },
@@ -9262,61 +9263,61 @@
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.8966,
+                  "p": 0.8945,
                   "odd": null
                 },
                 "under": {
-                  "p": 0.1034,
+                  "p": 0.1055,
                   "odd": null
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.7178,
+                  "p": 0.713,
                   "odd": null
                 },
                 "under": {
-                  "p": 0.2822,
+                  "p": 0.287,
                   "odd": null
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.4418,
+                  "p": 0.436,
                   "odd": null
                 },
                 "under": {
-                  "p": 0.5582,
+                  "p": 0.564,
                   "odd": null
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.2306,
+                  "p": 0.2259,
                   "odd": null
                 },
                 "under": {
-                  "p": 0.7694,
+                  "p": 0.7741,
                   "odd": null
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.1015,
+                  "p": 0.0986,
                   "odd": null
                 },
                 "under": {
-                  "p": 0.8985,
+                  "p": 0.9014,
                   "odd": null
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.0384,
+                  "p": 0.037,
                   "odd": null
                 },
                 "under": {
-                  "p": 0.9616,
+                  "p": 0.963,
                   "odd": null
                 }
               }
@@ -18706,7 +18707,8 @@
                 }
               }
             }
-          }
+          },
+          "frozen": true
         }
       ]
     },
@@ -21973,7 +21975,8 @@
                 }
               }
             }
-          }
+          },
+          "frozen": true
         }
       ]
     }
