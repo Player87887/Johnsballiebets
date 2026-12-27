@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:05:32.492389+00:00",
+  "generated_at": "2026-12-27T16:33:38.632187+00:00",
   "ev_threshold_pct": 5.0,
   "beslisregels": {
     "versie": 1,
@@ -2984,27 +2984,28 @@
                 }
               }
             }
-          }
+          },
+          "frozen": true
         },
         {
           "home": "Crystal Palace FC",
           "away": "Arsenal FC",
           "date": "2026-12-27T19:00:00Z",
-          "lambda_home": 0.641,
-          "lambda_away": 3.364,
-          "prob_home": 0.0334,
-          "prob_draw": 0.0948,
-          "prob_away": 0.8718,
+          "lambda_home": 0.639,
+          "lambda_away": 3.354,
+          "prob_home": 0.0335,
+          "prob_draw": 0.0953,
+          "prob_away": 0.8712,
           "bookmaker": "NL ≈ bet365 (6 stemmen)",
           "has_odds": true,
           "bets": [
             {
               "market": "1X2 Arsenal FC",
               "type": "1X2",
-              "model_prob": 0.8718,
-              "fair_odd": 1.147,
-              "book_odd": 1.377,
-              "ev_pct": 20.05,
+              "model_prob": 0.8712,
+              "fair_odd": 1.148,
+              "book_odd": 1.372,
+              "ev_pct": 19.52,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -3012,10 +3013,10 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.9138,
-              "fair_odd": 1.094,
-              "book_odd": 1.187,
-              "ev_pct": 8.47,
+              "model_prob": 0.9129,
+              "fair_odd": 1.095,
+              "book_odd": 1.182,
+              "ev_pct": 7.91,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -3023,10 +3024,10 @@
             {
               "market": "O/U 2.5 Over",
               "type": "O/U",
-              "model_prob": 0.7624,
-              "fair_odd": 1.312,
-              "book_odd": 1.595,
-              "ev_pct": 21.61,
+              "model_prob": 0.7606,
+              "fair_odd": 1.315,
+              "book_odd": 1.577,
+              "ev_pct": 19.95,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -3034,10 +3035,10 @@
             {
               "market": "O/U 3.5 Over",
               "type": "O/U",
-              "model_prob": 0.5672,
-              "fair_odd": 1.763,
-              "book_odd": 2.469,
-              "ev_pct": 40.03,
+              "model_prob": 0.5647,
+              "fair_odd": 1.771,
+              "book_odd": 2.413,
+              "ev_pct": 36.27,
               "stake": 15,
               "recommended": false,
               "needs_odd": false
@@ -3045,10 +3046,10 @@
             {
               "market": "O/U 4.5 Over",
               "type": "O/U",
-              "model_prob": 0.3717,
-              "fair_odd": 2.691,
-              "book_odd": 4.354,
-              "ev_pct": 61.82,
+              "model_prob": 0.3692,
+              "fair_odd": 2.708,
+              "book_odd": 4.199,
+              "ev_pct": 55.04,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -3059,18 +3060,18 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.538,
+              "base": 1.542,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Crystal Palace FC",
-                  "mult": 0.9077,
+                  "mult": 0.9053,
                   "detail": "scoort thuis 1.40 per duel (comp.-gem. 1.54)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Arsenal FC",
-                  "mult": 0.5741,
+                  "mult": 0.5726,
                   "detail": "incasseert uit 0.88 per duel (comp.-gem. 1.54)"
                 },
                 {
@@ -3106,7 +3107,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 0.9015,
+                  "mult": 0.9012,
                   "detail": "aanval Crystal Palace FC -0.08 · verdediging Arsenal FC +0.01"
                 },
                 {
@@ -3126,18 +3127,18 @@
               }
             },
             "away": {
-              "base": 1.258,
+              "base": 1.262,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Arsenal FC",
-                  "mult": 1.3259,
+                  "mult": 1.3217,
                   "detail": "scoort uit 1.67 per duel (comp.-gem. 1.26)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Crystal Palace FC",
-                  "mult": 1.5541,
+                  "mult": 1.5491,
                   "detail": "incasseert thuis 1.96 per duel (comp.-gem. 1.26)"
                 },
                 {
@@ -3186,35 +3187,35 @@
                 "explanation": "Niveau: dit seizoen weegt 66% na 16 duels (thuis + uit samen), 34% 2 seizoenen. Thuis/uit-verschil komt uit 2 seizoenen."
               }
             },
-            "league_avg_total": 2.796,
+            "league_avg_total": 2.804,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.0334,
-                "odd": 7.493
+                "p": 0.0335,
+                "odd": 7.473
               },
               "draw": {
-                "p": 0.0948,
-                "odd": 5.086
+                "p": 0.0953,
+                "odd": 5.136
               },
               "away": {
-                "p": 0.8718,
-                "odd": 1.377
+                "p": 0.8712,
+                "odd": 1.372
               }
             },
             "dc": {
               "1X": {
-                "p": 0.1282,
-                "odd": 3.032
+                "p": 0.1288,
+                "odd": 3.053
               },
               "X2": {
-                "p": 0.9666,
-                "odd": 1.093
+                "p": 0.9665,
+                "odd": 1.098
               },
               "12": {
-                "p": 0.9052,
+                "p": 0.9047,
                 "odd": 1.17
               }
             },
@@ -3222,62 +3223,62 @@
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.9766,
+                  "p": 0.9764,
                   "odd": 1.032
                 },
                 "under": {
-                  "p": 0.0234,
-                  "odd": 13.531
+                  "p": 0.0236,
+                  "odd": 12.997
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.9138,
-                  "odd": 1.187
+                  "p": 0.9129,
+                  "odd": 1.182
                 },
                 "under": {
-                  "p": 0.0862,
-                  "odd": 4.644
+                  "p": 0.0871,
+                  "odd": 4.977
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.7624,
-                  "odd": 1.595
+                  "p": 0.7606,
+                  "odd": 1.577
                 },
                 "under": {
-                  "p": 0.2376,
-                  "odd": 2.376
+                  "p": 0.2394,
+                  "odd": 2.419
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.5672,
-                  "odd": 2.469
+                  "p": 0.5647,
+                  "odd": 2.413
                 },
                 "under": {
-                  "p": 0.4328,
-                  "odd": 1.555
+                  "p": 0.4353,
+                  "odd": 1.578
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.3717,
-                  "odd": 4.354
+                  "p": 0.3692,
+                  "odd": 4.199
                 },
                 "under": {
-                  "p": 0.6283,
-                  "odd": 1.222
+                  "p": 0.6308,
+                  "odd": 1.23
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.2151,
-                  "odd": 8.047
+                  "p": 0.2131,
+                  "odd": 7.703
                 },
                 "under": {
-                  "p": 0.7849,
-                  "odd": 1.08
+                  "p": 0.7869,
+                  "odd": 1.089
                 }
               }
             }
@@ -3287,21 +3288,21 @@
           "home": "Hull City AFC",
           "away": "Leeds United FC",
           "date": "2026-12-29T19:30:00Z",
-          "lambda_home": 1.431,
-          "lambda_away": 0.879,
-          "prob_home": 0.4832,
-          "prob_draw": 0.3018,
-          "prob_away": 0.215,
+          "lambda_home": 1.421,
+          "lambda_away": 0.877,
+          "prob_home": 0.481,
+          "prob_draw": 0.3031,
+          "prob_away": 0.2159,
           "bookmaker": "NL ≈ bet365 (6 stemmen)",
           "has_odds": true,
           "bets": [
             {
               "market": "1X2 Hull City AFC",
               "type": "1X2",
-              "model_prob": 0.4832,
-              "fair_odd": 2.07,
-              "book_odd": 4.518,
-              "ev_pct": 118.31,
+              "model_prob": 0.481,
+              "fair_odd": 2.079,
+              "book_odd": 4.568,
+              "ev_pct": 119.71,
               "stake": 10,
               "recommended": true,
               "needs_odd": false
@@ -3309,10 +3310,10 @@
             {
               "market": "1X2 Gelijkspel",
               "type": "1X2",
-              "model_prob": 0.3018,
-              "fair_odd": 3.313,
+              "model_prob": 0.3031,
+              "fair_odd": 3.299,
               "book_odd": 3.578,
-              "ev_pct": 8.0,
+              "ev_pct": 8.46,
               "stake": 5,
               "recommended": true,
               "needs_odd": false
@@ -3320,10 +3321,10 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.6876,
-              "fair_odd": 1.454,
+              "model_prob": 0.6848,
+              "fair_odd": 1.46,
               "book_odd": 1.355,
-              "ev_pct": -6.83,
+              "ev_pct": -7.21,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -3331,10 +3332,10 @@
             {
               "market": "O/U 1.5 Under",
               "type": "O/U",
-              "model_prob": 0.3124,
-              "fair_odd": 3.201,
+              "model_prob": 0.3152,
+              "fair_odd": 3.173,
               "book_odd": 3.187,
-              "ev_pct": -0.44,
+              "ev_pct": 0.45,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -3342,21 +3343,21 @@
             {
               "market": "O/U 2.5 Under",
               "type": "O/U",
-              "model_prob": 0.5935,
-              "fair_odd": 1.685,
+              "model_prob": 0.5967,
+              "fair_odd": 1.676,
               "book_odd": 1.762,
-              "ev_pct": 4.57,
+              "ev_pct": 5.14,
               "stake": 15,
-              "recommended": false,
+              "recommended": true,
               "needs_odd": false
             },
             {
               "market": "O/U 3.5 Under",
               "type": "O/U",
-              "model_prob": 0.7974,
-              "fair_odd": 1.254,
+              "model_prob": 0.7999,
+              "fair_odd": 1.25,
               "book_odd": 1.278,
-              "ev_pct": 1.9,
+              "ev_pct": 2.22,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -3364,10 +3365,10 @@
             {
               "market": "O/U 4.5 Under",
               "type": "O/U",
-              "model_prob": 0.9151,
-              "fair_odd": 1.093,
+              "model_prob": 0.9166,
+              "fair_odd": 1.091,
               "book_odd": 1.091,
-              "ev_pct": -0.16,
+              "ev_pct": -0.0,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -3375,10 +3376,10 @@
             {
               "market": "O/U 5.5 Under",
               "type": "O/U",
-              "model_prob": 0.9695,
+              "model_prob": 0.9702,
               "fair_odd": 1.031,
               "book_odd": 1.028,
-              "ev_pct": -0.34,
+              "ev_pct": -0.27,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -3391,18 +3392,18 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.538,
+              "base": 1.542,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Hull City AFC",
-                  "mult": 0.972,
+                  "mult": 0.9695,
                   "detail": "scoort thuis 1.50 per duel (comp.-gem. 1.54)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Leeds United FC",
-                  "mult": 0.9122,
+                  "mult": 0.9099,
                   "detail": "incasseert uit 1.40 per duel (comp.-gem. 1.54)"
                 },
                 {
@@ -3420,8 +3421,8 @@
                 {
                   "key": "position",
                   "label": "Stand Hull City AFC",
-                  "mult": 1.0105,
-                  "detail": "8e van 20"
+                  "mult": 1.0063,
+                  "detail": "9e van 20"
                 },
                 {
                   "key": "h2h",
@@ -3438,7 +3439,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 0.9611,
+                  "mult": 0.9608,
                   "detail": "aanval Hull City AFC -0.14 · verdediging Leeds United FC +0.08"
                 },
                 {
@@ -3458,18 +3459,18 @@
               }
             },
             "away": {
-              "base": 1.258,
+              "base": 1.262,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Leeds United FC",
-                  "mult": 0.8402,
+                  "mult": 0.8376,
                   "detail": "scoort uit 1.06 per duel (comp.-gem. 1.26)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Hull City AFC",
-                  "mult": 0.6844,
+                  "mult": 0.6823,
                   "detail": "incasseert thuis 0.86 per duel (comp.-gem. 1.26)"
                 },
                 {
@@ -3499,7 +3500,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 1.2382,
+                  "mult": 1.2389,
                   "detail": "aanval Leeds United FC -0.03 · verdediging Hull City AFC +0.21"
                 },
                 {
@@ -3518,35 +3519,35 @@
                 "explanation": "Niveau: dit seizoen weegt 67% na 17 duels (thuis + uit samen), 33% prior_thin. Thuis/uit-verschil komt uit prior_thin."
               }
             },
-            "league_avg_total": 2.796,
+            "league_avg_total": 2.804,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.4832,
-                "odd": 4.518
+                "p": 0.481,
+                "odd": 4.568
               },
               "draw": {
-                "p": 0.3018,
+                "p": 0.3031,
                 "odd": 3.578
               },
               "away": {
-                "p": 0.215,
+                "p": 0.2159,
                 "odd": 1.783
               }
             },
             "dc": {
               "1X": {
-                "p": 0.785,
-                "odd": 1.995
+                "p": 0.7841,
+                "odd": 1.99
               },
               "X2": {
-                "p": 0.5168,
+                "p": 0.519,
                 "odd": 1.198
               },
               "12": {
-                "p": 0.6982,
+                "p": 0.6969,
                 "odd": 1.282
               }
             },
@@ -3554,61 +3555,61 @@
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.8845,
+                  "p": 0.8832,
                   "odd": 1.071
                 },
                 "under": {
-                  "p": 0.1155,
+                  "p": 0.1168,
                   "odd": 8.455
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.6876,
+                  "p": 0.6848,
                   "odd": 1.355
                 },
                 "under": {
-                  "p": 0.3124,
+                  "p": 0.3152,
                   "odd": 3.187
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.4065,
-                  "odd": 2.064
+                  "p": 0.4033,
+                  "odd": 2.069
                 },
                 "under": {
-                  "p": 0.5935,
+                  "p": 0.5967,
                   "odd": 1.762
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.2026,
+                  "p": 0.2001,
                   "odd": 3.682
                 },
                 "under": {
-                  "p": 0.7974,
+                  "p": 0.7999,
                   "odd": 1.278
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.0849,
+                  "p": 0.0834,
                   "odd": 7.067
                 },
                 "under": {
-                  "p": 0.9151,
+                  "p": 0.9166,
                   "odd": 1.091
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.0305,
+                  "p": 0.0298,
                   "odd": 12.292
                 },
                 "under": {
-                  "p": 0.9695,
+                  "p": 0.9702,
                   "odd": 1.028
                 }
               }
@@ -3619,21 +3620,21 @@
           "home": "Tottenham Hotspur FC",
           "away": "Brighton & Hove Albion FC",
           "date": "2026-12-29T19:30:00Z",
-          "lambda_home": 0.901,
-          "lambda_away": 2.061,
-          "prob_home": 0.1426,
-          "prob_draw": 0.2276,
-          "prob_away": 0.6298,
+          "lambda_home": 0.898,
+          "lambda_away": 2.055,
+          "prob_home": 0.1428,
+          "prob_draw": 0.2282,
+          "prob_away": 0.629,
           "bookmaker": "NL ≈ bet365 (6 stemmen)",
           "has_odds": true,
           "bets": [
             {
               "market": "1X2 Brighton & Hove Albion FC",
               "type": "1X2",
-              "model_prob": 0.6298,
-              "fair_odd": 1.588,
-              "book_odd": 2.533,
-              "ev_pct": 59.53,
+              "model_prob": 0.629,
+              "fair_odd": 1.59,
+              "book_odd": 2.508,
+              "ev_pct": 57.75,
               "stake": 15,
               "recommended": true,
               "needs_odd": false
@@ -3641,10 +3642,10 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.8076,
-              "fair_odd": 1.238,
-              "book_odd": 1.239,
-              "ev_pct": 0.06,
+              "model_prob": 0.8063,
+              "fair_odd": 1.24,
+              "book_odd": 1.24,
+              "ev_pct": -0.02,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -3652,10 +3653,10 @@
             {
               "market": "O/U 2.5 Over",
               "type": "O/U",
-              "model_prob": 0.5682,
-              "fair_odd": 1.76,
-              "book_odd": 1.736,
-              "ev_pct": -1.35,
+              "model_prob": 0.5663,
+              "fair_odd": 1.766,
+              "book_odd": 1.762,
+              "ev_pct": -0.22,
               "stake": 15,
               "recommended": false,
               "needs_odd": false
@@ -3663,10 +3664,10 @@
             {
               "market": "O/U 3.5 Over",
               "type": "O/U",
-              "model_prob": 0.3442,
-              "fair_odd": 2.905,
-              "book_odd": 2.785,
-              "ev_pct": -4.13,
+              "model_prob": 0.3423,
+              "fair_odd": 2.921,
+              "book_odd": 2.835,
+              "ev_pct": -2.96,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -3674,32 +3675,21 @@
             {
               "market": "O/U 4.5 Over",
               "type": "O/U",
-              "model_prob": 0.1784,
-              "fair_odd": 5.606,
-              "book_odd": 5.118,
-              "ev_pct": -8.7,
+              "model_prob": 0.1769,
+              "fair_odd": 5.652,
+              "book_odd": 5.147,
+              "ev_pct": -8.93,
               "stake": 2.5,
-              "recommended": false,
-              "needs_odd": false
-            },
-            {
-              "market": "O/U 2.5 Under",
-              "type": "O/U",
-              "model_prob": 0.4318,
-              "fair_odd": 2.316,
-              "book_odd": 2.094,
-              "ev_pct": -9.59,
-              "stake": 5,
               "recommended": false,
               "needs_odd": false
             },
             {
               "market": "O/U 3.5 Under",
               "type": "O/U",
-              "model_prob": 0.6558,
-              "fair_odd": 1.525,
-              "book_odd": 1.445,
-              "ev_pct": -5.24,
+              "model_prob": 0.6577,
+              "fair_odd": 1.52,
+              "book_odd": 1.425,
+              "ev_pct": -6.28,
               "stake": 15,
               "recommended": false,
               "needs_odd": false
@@ -3707,10 +3697,10 @@
             {
               "market": "O/U 4.5 Under",
               "type": "O/U",
-              "model_prob": 0.8216,
-              "fair_odd": 1.217,
-              "book_odd": 1.165,
-              "ev_pct": -4.28,
+              "model_prob": 0.8231,
+              "fair_odd": 1.215,
+              "book_odd": 1.16,
+              "ev_pct": -4.53,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -3718,10 +3708,10 @@
             {
               "market": "O/U 5.5 Under",
               "type": "O/U",
-              "model_prob": 0.9199,
-              "fair_odd": 1.087,
-              "book_odd": 1.055,
-              "ev_pct": -2.95,
+              "model_prob": 0.9207,
+              "fair_odd": 1.086,
+              "book_odd": 1.051,
+              "ev_pct": -3.23,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -3732,18 +3722,18 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.538,
+              "base": 1.542,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Tottenham Hotspur FC",
-                  "mult": 0.8121,
+                  "mult": 0.81,
                   "detail": "scoort thuis 1.25 per duel (comp.-gem. 1.54)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Brighton & Hove Albion FC",
-                  "mult": 0.7016,
+                  "mult": 0.6997,
                   "detail": "incasseert uit 1.08 per duel (comp.-gem. 1.54)"
                 },
                 {
@@ -3779,7 +3769,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 1.0616,
+                  "mult": 1.0618,
                   "detail": "aanval Tottenham Hotspur FC -0.01 · verdediging Brighton & Hove Albion FC +0.06"
                 },
                 {
@@ -3799,18 +3789,18 @@
               }
             },
             "away": {
-              "base": 1.258,
+              "base": 1.262,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Brighton & Hove Albion FC",
-                  "mult": 1.469,
+                  "mult": 1.4643,
                   "detail": "scoort uit 1.85 per duel (comp.-gem. 1.26)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Tottenham Hotspur FC",
-                  "mult": 0.9897,
+                  "mult": 0.9865,
                   "detail": "incasseert thuis 1.25 per duel (comp.-gem. 1.26)"
                 },
                 {
@@ -3859,98 +3849,98 @@
                 "explanation": "Niveau: dit seizoen weegt 67% na 17 duels (thuis + uit samen), 33% 2 seizoenen. Thuis/uit-verschil komt uit 2 seizoenen."
               }
             },
-            "league_avg_total": 2.796,
+            "league_avg_total": 2.804,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.1426,
-                "odd": 2.682
+                "p": 0.1428,
+                "odd": 2.704
               },
               "draw": {
-                "p": 0.2276,
-                "odd": 3.42
+                "p": 0.2282,
+                "odd": 3.395
               },
               "away": {
-                "p": 0.6298,
-                "odd": 2.533
+                "p": 0.629,
+                "odd": 2.508
               }
             },
             "dc": {
               "1X": {
-                "p": 0.3702,
-                "odd": 1.505
+                "p": 0.371,
+                "odd": 1.51
               },
               "X2": {
-                "p": 0.8574,
-                "odd": 1.46
+                "p": 0.8572,
+                "odd": 1.455
               },
               "12": {
-                "p": 0.7724,
-                "odd": 1.304
+                "p": 0.7718,
+                "odd": 1.314
               }
             },
             "bron": "nl",
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.9358,
+                  "p": 0.9353,
                   "odd": 1.048
                 },
                 "under": {
-                  "p": 0.0642,
-                  "odd": 10.197
+                  "p": 0.0647,
+                  "odd": 10.096
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.8076,
-                  "odd": 1.239
+                  "p": 0.8063,
+                  "odd": 1.24
                 },
                 "under": {
-                  "p": 0.1924,
-                  "odd": 4.079
+                  "p": 0.1937,
+                  "odd": 4.028
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.5682,
-                  "odd": 1.736
+                  "p": 0.5663,
+                  "odd": 1.762
                 },
                 "under": {
-                  "p": 0.4318,
-                  "odd": 2.094
+                  "p": 0.4337,
+                  "odd": 2.059
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.3442,
-                  "odd": 2.785
+                  "p": 0.3423,
+                  "odd": 2.835
                 },
                 "under": {
-                  "p": 0.6558,
-                  "odd": 1.445
+                  "p": 0.6577,
+                  "odd": 1.425
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.1784,
-                  "odd": 5.118
+                  "p": 0.1769,
+                  "odd": 5.147
                 },
                 "under": {
-                  "p": 0.8216,
-                  "odd": 1.165
+                  "p": 0.8231,
+                  "odd": 1.16
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.0801,
-                  "odd": 9.564
+                  "p": 0.0793,
+                  "odd": 9.648
                 },
                 "under": {
-                  "p": 0.9199,
-                  "odd": 1.055
+                  "p": 0.9207,
+                  "odd": 1.051
                 }
               }
             }
@@ -3960,21 +3950,21 @@
           "home": "Everton FC",
           "away": "Manchester City FC",
           "date": "2026-12-29T20:15:00Z",
-          "lambda_home": 0.828,
-          "lambda_away": 2.276,
-          "prob_home": 0.1097,
-          "prob_draw": 0.2006,
-          "prob_away": 0.6897,
+          "lambda_home": 0.825,
+          "lambda_away": 2.269,
+          "prob_home": 0.1099,
+          "prob_draw": 0.2012,
+          "prob_away": 0.6888,
           "bookmaker": "NL ≈ bet365 (6 stemmen)",
           "has_odds": true,
           "bets": [
             {
               "market": "1X2 Manchester City FC",
               "type": "1X2",
-              "model_prob": 0.6897,
-              "fair_odd": 1.45,
-              "book_odd": 1.653,
-              "ev_pct": 14.0,
+              "model_prob": 0.6888,
+              "fair_odd": 1.452,
+              "book_odd": 1.647,
+              "ev_pct": 13.45,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -3982,10 +3972,10 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.8268,
-              "fair_odd": 1.209,
+              "model_prob": 0.8256,
+              "fair_odd": 1.211,
               "book_odd": 1.19,
-              "ev_pct": -1.61,
+              "ev_pct": -1.76,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -3993,10 +3983,10 @@
             {
               "market": "O/U 2.5 Over",
               "type": "O/U",
-              "model_prob": 0.5997,
-              "fair_odd": 1.668,
+              "model_prob": 0.5977,
+              "fair_odd": 1.673,
               "book_odd": 1.611,
-              "ev_pct": -3.39,
+              "ev_pct": -3.72,
               "stake": 15,
               "recommended": false,
               "needs_odd": false
@@ -4004,10 +3994,10 @@
             {
               "market": "O/U 3.5 Over",
               "type": "O/U",
-              "model_prob": 0.376,
-              "fair_odd": 2.659,
-              "book_odd": 2.489,
-              "ev_pct": -6.41,
+              "model_prob": 0.3739,
+              "fair_odd": 2.674,
+              "book_odd": 2.485,
+              "ev_pct": -7.08,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -4015,10 +4005,10 @@
             {
               "market": "O/U 2.5 Under",
               "type": "O/U",
-              "model_prob": 0.4003,
-              "fair_odd": 2.498,
+              "model_prob": 0.4023,
+              "fair_odd": 2.485,
               "book_odd": 2.314,
-              "ev_pct": -7.36,
+              "ev_pct": -6.9,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -4026,10 +4016,10 @@
             {
               "market": "O/U 3.5 Under",
               "type": "O/U",
-              "model_prob": 0.624,
-              "fair_odd": 1.603,
-              "book_odd": 1.536,
-              "ev_pct": -4.16,
+              "model_prob": 0.6261,
+              "fair_odd": 1.597,
+              "book_odd": 1.54,
+              "ev_pct": -3.59,
               "stake": 15,
               "recommended": false,
               "needs_odd": false
@@ -4037,10 +4027,10 @@
             {
               "market": "O/U 4.5 Under",
               "type": "O/U",
-              "model_prob": 0.7975,
-              "fair_odd": 1.254,
-              "book_odd": 1.21,
-              "ev_pct": -3.5,
+              "model_prob": 0.7991,
+              "fair_odd": 1.251,
+              "book_odd": 1.212,
+              "ev_pct": -3.14,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -4048,10 +4038,10 @@
             {
               "market": "O/U 5.5 Under",
               "type": "O/U",
-              "model_prob": 0.9053,
-              "fair_odd": 1.105,
-              "book_odd": 1.075,
-              "ev_pct": -2.68,
+              "model_prob": 0.9063,
+              "fair_odd": 1.103,
+              "book_odd": 1.077,
+              "ev_pct": -2.39,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -4062,18 +4052,18 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.538,
+              "base": 1.542,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Everton FC",
-                  "mult": 0.816,
+                  "mult": 0.8139,
                   "detail": "scoort thuis 1.25 per duel (comp.-gem. 1.54)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Manchester City FC",
-                  "mult": 0.8264,
+                  "mult": 0.8243,
                   "detail": "incasseert uit 1.27 per duel (comp.-gem. 1.54)"
                 },
                 {
@@ -4129,18 +4119,18 @@
               }
             },
             "away": {
-              "base": 1.258,
+              "base": 1.262,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Manchester City FC",
-                  "mult": 1.3736,
+                  "mult": 1.3693,
                   "detail": "scoort uit 1.73 per duel (comp.-gem. 1.26)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Everton FC",
-                  "mult": 1.0906,
+                  "mult": 1.0872,
                   "detail": "incasseert thuis 1.37 per duel (comp.-gem. 1.26)"
                 },
                 {
@@ -4189,35 +4179,35 @@
                 "explanation": "Niveau: dit seizoen weegt 67% na 17 duels (thuis + uit samen), 33% 2 seizoenen. Thuis/uit-verschil komt uit 2 seizoenen."
               }
             },
-            "league_avg_total": 2.796,
+            "league_avg_total": 2.804,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.1097,
-                "odd": 4.709
+                "p": 0.1099,
+                "odd": 4.746
               },
               "draw": {
-                "p": 0.2006,
-                "odd": 4.097
+                "p": 0.2012,
+                "odd": 4.125
               },
               "away": {
-                "p": 0.6897,
-                "odd": 1.653
+                "p": 0.6888,
+                "odd": 1.647
               }
             },
             "dc": {
               "1X": {
-                "p": 0.3103,
-                "odd": 2.186
+                "p": 0.3112,
+                "odd": 2.202
               },
               "X2": {
-                "p": 0.8903,
-                "odd": 1.185
+                "p": 0.8901,
+                "odd": 1.193
               },
               "12": {
-                "p": 0.7994,
+                "p": 0.7988,
                 "odd": 1.233
               }
             },
@@ -4225,62 +4215,62 @@
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.9441,
+                  "p": 0.9437,
                   "odd": 1.032
                 },
                 "under": {
-                  "p": 0.0559,
+                  "p": 0.0563,
                   "odd": 11.954
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.8268,
+                  "p": 0.8256,
                   "odd": 1.19
                 },
                 "under": {
-                  "p": 0.1732,
+                  "p": 0.1744,
                   "odd": 4.699
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.5997,
+                  "p": 0.5977,
                   "odd": 1.611
                 },
                 "under": {
-                  "p": 0.4003,
+                  "p": 0.4023,
                   "odd": 2.314
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.376,
-                  "odd": 2.489
+                  "p": 0.3739,
+                  "odd": 2.485
                 },
                 "under": {
-                  "p": 0.624,
-                  "odd": 1.536
+                  "p": 0.6261,
+                  "odd": 1.54
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.2025,
+                  "p": 0.2009,
                   "odd": 4.349
                 },
                 "under": {
-                  "p": 0.7975,
-                  "odd": 1.21
+                  "p": 0.7991,
+                  "odd": 1.212
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.0947,
+                  "p": 0.0937,
                   "odd": 7.945
                 },
                 "under": {
-                  "p": 0.9053,
-                  "odd": 1.075
+                  "p": 0.9063,
+                  "odd": 1.077
                 }
               }
             }
@@ -4290,21 +4280,21 @@
           "home": "Fulham FC",
           "away": "Arsenal FC",
           "date": "2026-12-30T19:30:00Z",
-          "lambda_home": 0.591,
-          "lambda_away": 2.122,
-          "prob_home": 0.0795,
-          "prob_draw": 0.2012,
-          "prob_away": 0.7193,
+          "lambda_home": 0.589,
+          "lambda_away": 2.115,
+          "prob_home": 0.0796,
+          "prob_draw": 0.2019,
+          "prob_away": 0.7185,
           "bookmaker": "NL ≈ bet365 (6 stemmen)",
           "has_odds": true,
           "bets": [
             {
               "market": "1X2 Arsenal FC",
               "type": "1X2",
-              "model_prob": 0.7193,
-              "fair_odd": 1.39,
-              "book_odd": 1.485,
-              "ev_pct": 6.81,
+              "model_prob": 0.7185,
+              "fair_odd": 1.392,
+              "book_odd": 1.496,
+              "ev_pct": 7.49,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -4312,10 +4302,10 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.7644,
-              "fair_odd": 1.308,
+              "model_prob": 0.7629,
+              "fair_odd": 1.311,
               "book_odd": 1.23,
-              "ev_pct": -5.98,
+              "ev_pct": -6.16,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -4323,10 +4313,10 @@
             {
               "market": "O/U 1.5 Under",
               "type": "O/U",
-              "model_prob": 0.2356,
-              "fair_odd": 4.244,
-              "book_odd": 4.065,
-              "ev_pct": -4.23,
+              "model_prob": 0.2371,
+              "fair_odd": 4.218,
+              "book_odd": 4.115,
+              "ev_pct": -2.45,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -4334,10 +4324,10 @@
             {
               "market": "O/U 2.5 Under",
               "type": "O/U",
-              "model_prob": 0.4906,
-              "fair_odd": 2.038,
-              "book_odd": 2.118,
-              "ev_pct": 3.91,
+              "model_prob": 0.4926,
+              "fair_odd": 2.03,
+              "book_odd": 2.128,
+              "ev_pct": 4.83,
               "stake": 10,
               "recommended": false,
               "needs_odd": false
@@ -4345,10 +4335,10 @@
             {
               "market": "O/U 3.5 Under",
               "type": "O/U",
-              "model_prob": 0.7114,
-              "fair_odd": 1.406,
-              "book_odd": 1.44,
-              "ev_pct": 2.44,
+              "model_prob": 0.7132,
+              "fair_odd": 1.402,
+              "book_odd": 1.448,
+              "ev_pct": 3.27,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -4356,10 +4346,10 @@
             {
               "market": "O/U 4.5 Under",
               "type": "O/U",
-              "model_prob": 0.8611,
-              "fair_odd": 1.161,
+              "model_prob": 0.8623,
+              "fair_odd": 1.16,
               "book_odd": 1.167,
-              "ev_pct": 0.49,
+              "ev_pct": 0.63,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -4367,10 +4357,10 @@
             {
               "market": "O/U 5.5 Under",
               "type": "O/U",
-              "model_prob": 0.9423,
+              "model_prob": 0.9429,
               "fair_odd": 1.061,
               "book_odd": 1.057,
-              "ev_pct": -0.4,
+              "ev_pct": -0.33,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -4381,18 +4371,18 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.538,
+              "base": 1.542,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Fulham FC",
-                  "mult": 0.7939,
+                  "mult": 0.7918,
                   "detail": "scoort thuis 1.22 per duel (comp.-gem. 1.54)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Arsenal FC",
-                  "mult": 0.5741,
+                  "mult": 0.5726,
                   "detail": "incasseert uit 0.88 per duel (comp.-gem. 1.54)"
                 },
                 {
@@ -4428,7 +4418,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 0.9396,
+                  "mult": 0.9394,
                   "detail": "aanval Fulham FC -0.04 · verdediging Arsenal FC +0.01"
                 },
                 {
@@ -4448,18 +4438,18 @@
               }
             },
             "away": {
-              "base": 1.258,
+              "base": 1.262,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Arsenal FC",
-                  "mult": 1.3259,
+                  "mult": 1.3217,
                   "detail": "scoort uit 1.67 per duel (comp.-gem. 1.26)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Fulham FC",
-                  "mult": 1.1033,
+                  "mult": 1.0998,
                   "detail": "incasseert thuis 1.39 per duel (comp.-gem. 1.26)"
                 },
                 {
@@ -4489,7 +4479,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 1.0309,
+                  "mult": 1.031,
                   "detail": "aanval Arsenal FC -0.00 · verdediging Fulham FC +0.07"
                 },
                 {
@@ -4508,35 +4498,35 @@
                 "explanation": "Niveau: dit seizoen weegt 66% na 16 duels (thuis + uit samen), 34% 2 seizoenen. Thuis/uit-verschil komt uit 2 seizoenen."
               }
             },
-            "league_avg_total": 2.796,
+            "league_avg_total": 2.804,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.0795,
-                "odd": 6.163
+                "p": 0.0796,
+                "odd": 6.065
               },
               "draw": {
-                "p": 0.2012,
-                "odd": 4.461
+                "p": 0.2019,
+                "odd": 4.397
               },
               "away": {
-                "p": 0.7193,
-                "odd": 1.485
+                "p": 0.7185,
+                "odd": 1.496
               }
             },
             "dc": {
               "1X": {
-                "p": 0.2807,
-                "odd": 2.544
+                "p": 0.2815,
+                "odd": 2.519
               },
               "X2": {
-                "p": 0.9205,
-                "odd": 1.128
+                "p": 0.9204,
+                "odd": 1.133
               },
               "12": {
-                "p": 0.7988,
+                "p": 0.7981,
                 "odd": 1.197
               }
             },
@@ -4544,61 +4534,61 @@
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.9228,
+                  "p": 0.9222,
                   "odd": 1.037
                 },
                 "under": {
-                  "p": 0.0772,
-                  "odd": 10.958
+                  "p": 0.0778,
+                  "odd": 12.095
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.7644,
+                  "p": 0.7629,
                   "odd": 1.23
                 },
                 "under": {
-                  "p": 0.2356,
-                  "odd": 4.065
+                  "p": 0.2371,
+                  "odd": 4.115
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.5094,
-                  "odd": 1.713
+                  "p": 0.5074,
+                  "odd": 1.708
                 },
                 "under": {
-                  "p": 0.4906,
-                  "odd": 2.118
+                  "p": 0.4926,
+                  "odd": 2.128
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.2886,
+                  "p": 0.2868,
                   "odd": 2.776
                 },
                 "under": {
-                  "p": 0.7114,
-                  "odd": 1.44
+                  "p": 0.7132,
+                  "odd": 1.448
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.1389,
-                  "odd": 5.048
+                  "p": 0.1377,
+                  "odd": 5.01
                 },
                 "under": {
-                  "p": 0.8611,
+                  "p": 0.8623,
                   "odd": 1.167
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.0577,
-                  "odd": 8.63
+                  "p": 0.0571,
+                  "odd": 8.58
                 },
                 "under": {
-                  "p": 0.9423,
+                  "p": 0.9429,
                   "odd": 1.057
                 }
               }
@@ -4609,21 +4599,21 @@
           "home": "Coventry City FC",
           "away": "Brentford FC",
           "date": "2026-12-30T19:30:00Z",
-          "lambda_home": 0.904,
-          "lambda_away": 2.242,
-          "prob_home": 0.1265,
-          "prob_draw": 0.2084,
-          "prob_away": 0.6651,
+          "lambda_home": 0.902,
+          "lambda_away": 2.235,
+          "prob_home": 0.1267,
+          "prob_draw": 0.2091,
+          "prob_away": 0.6643,
           "bookmaker": "NL ≈ bet365 (6 stemmen)",
           "has_odds": true,
           "bets": [
             {
               "market": "1X2 Brentford FC",
               "type": "1X2",
-              "model_prob": 0.6651,
-              "fair_odd": 1.503,
-              "book_odd": 1.852,
-              "ev_pct": 23.18,
+              "model_prob": 0.6643,
+              "fair_odd": 1.505,
+              "book_odd": 1.828,
+              "ev_pct": 21.43,
               "stake": 15,
               "recommended": true,
               "needs_odd": false
@@ -4631,10 +4621,10 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.833,
-              "fair_odd": 1.201,
+              "model_prob": 0.8317,
+              "fair_odd": 1.202,
               "book_odd": 1.185,
-              "ev_pct": -1.29,
+              "ev_pct": -1.44,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -4642,10 +4632,10 @@
             {
               "market": "O/U 2.5 Over",
               "type": "O/U",
-              "model_prob": 0.6087,
-              "fair_odd": 1.643,
+              "model_prob": 0.6067,
+              "fair_odd": 1.648,
               "book_odd": 1.591,
-              "ev_pct": -3.15,
+              "ev_pct": -3.47,
               "stake": 15,
               "recommended": false,
               "needs_odd": false
@@ -4653,21 +4643,10 @@
             {
               "market": "O/U 3.5 Over",
               "type": "O/U",
-              "model_prob": 0.3854,
-              "fair_odd": 2.594,
-              "book_odd": 2.444,
-              "ev_pct": -5.8,
-              "stake": 5,
-              "recommended": false,
-              "needs_odd": false
-            },
-            {
-              "market": "O/U 4.5 Over",
-              "type": "O/U",
-              "model_prob": 0.2098,
-              "fair_odd": 4.766,
-              "book_odd": 4.291,
-              "ev_pct": -9.96,
+              "model_prob": 0.3833,
+              "fair_odd": 2.609,
+              "book_odd": 2.448,
+              "ev_pct": -6.16,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -4675,10 +4654,10 @@
             {
               "market": "O/U 2.5 Under",
               "type": "O/U",
-              "model_prob": 0.3913,
-              "fair_odd": 2.556,
+              "model_prob": 0.3933,
+              "fair_odd": 2.543,
               "book_odd": 2.344,
-              "ev_pct": -8.29,
+              "ev_pct": -7.81,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -4686,10 +4665,10 @@
             {
               "market": "O/U 3.5 Under",
               "type": "O/U",
-              "model_prob": 0.6146,
-              "fair_odd": 1.627,
+              "model_prob": 0.6167,
+              "fair_odd": 1.622,
               "book_odd": 1.553,
-              "ev_pct": -4.56,
+              "ev_pct": -4.23,
               "stake": 15,
               "recommended": false,
               "needs_odd": false
@@ -4697,10 +4676,10 @@
             {
               "market": "O/U 4.5 Under",
               "type": "O/U",
-              "model_prob": 0.7902,
-              "fair_odd": 1.266,
+              "model_prob": 0.7918,
+              "fair_odd": 1.263,
               "book_odd": 1.217,
-              "ev_pct": -3.84,
+              "ev_pct": -3.63,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -4708,10 +4687,10 @@
             {
               "market": "O/U 5.5 Under",
               "type": "O/U",
-              "model_prob": 0.9007,
-              "fair_odd": 1.11,
+              "model_prob": 0.9017,
+              "fair_odd": 1.109,
               "book_odd": 1.077,
-              "ev_pct": -3.0,
+              "ev_pct": -2.89,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -4724,18 +4703,18 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.538,
+              "base": 1.542,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Coventry City FC",
-                  "mult": 0.7841,
+                  "mult": 0.7821,
                   "detail": "scoort thuis 1.21 per duel (comp.-gem. 1.54)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Brentford FC",
-                  "mult": 0.7406,
+                  "mult": 0.7387,
                   "detail": "incasseert uit 1.14 per duel (comp.-gem. 1.54)"
                 },
                 {
@@ -4771,7 +4750,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 1.0303,
+                  "mult": 1.0304,
                   "detail": "aanval Coventry City FC -0.02 · verdediging Brentford FC +0.05"
                 },
                 {
@@ -4791,18 +4770,18 @@
               }
             },
             "away": {
-              "base": 1.258,
+              "base": 1.262,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Brentford FC",
-                  "mult": 1.1105,
+                  "mult": 1.107,
                   "detail": "scoort uit 1.40 per duel (comp.-gem. 1.26)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Coventry City FC",
-                  "mult": 1.5811,
+                  "mult": 1.5761,
                   "detail": "incasseert thuis 1.99 per duel (comp.-gem. 1.26)"
                 },
                 {
@@ -4832,7 +4811,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 0.989,
+                  "mult": 0.9889,
                   "detail": "aanval Brentford FC -0.03 · verdediging Coventry City FC +0.00"
                 },
                 {
@@ -4851,35 +4830,35 @@
                 "explanation": "Niveau: dit seizoen weegt 67% na 17 duels (thuis + uit samen), 33% 2 seizoenen. Thuis/uit-verschil komt uit 2 seizoenen."
               }
             },
-            "league_avg_total": 2.796,
+            "league_avg_total": 2.804,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.1265,
-                "odd": 3.786
+                "p": 0.1267,
+                "odd": 3.852
               },
               "draw": {
-                "p": 0.2084,
-                "odd": 3.922
+                "p": 0.2091,
+                "odd": 3.947
               },
               "away": {
-                "p": 0.6651,
-                "odd": 1.852
+                "p": 0.6643,
+                "odd": 1.828
               }
             },
             "dc": {
               "1X": {
-                "p": 0.3349,
-                "odd": 1.911
+                "p": 0.3357,
+                "odd": 1.937
               },
               "X2": {
-                "p": 0.8735,
-                "odd": 1.262
+                "p": 0.8733,
+                "odd": 1.254
               },
               "12": {
-                "p": 0.7916,
+                "p": 0.7909,
                 "odd": 1.238
               }
             },
@@ -4887,61 +4866,61 @@
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.9456,
+                  "p": 0.9452,
                   "odd": 1.032
                 },
                 "under": {
-                  "p": 0.0544,
+                  "p": 0.0548,
                   "odd": 11.954
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.833,
+                  "p": 0.8317,
                   "odd": 1.185
                 },
                 "under": {
-                  "p": 0.167,
+                  "p": 0.1683,
                   "odd": 4.759
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.6087,
+                  "p": 0.6067,
                   "odd": 1.591
                 },
                 "under": {
-                  "p": 0.3913,
+                  "p": 0.3933,
                   "odd": 2.344
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.3854,
-                  "odd": 2.444
+                  "p": 0.3833,
+                  "odd": 2.448
                 },
                 "under": {
-                  "p": 0.6146,
+                  "p": 0.6167,
                   "odd": 1.553
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.2098,
+                  "p": 0.2082,
                   "odd": 4.291
                 },
                 "under": {
-                  "p": 0.7902,
+                  "p": 0.7918,
                   "odd": 1.217
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.0993,
+                  "p": 0.0983,
                   "odd": 7.419
                 },
                 "under": {
-                  "p": 0.9007,
+                  "p": 0.9017,
                   "odd": 1.077
                 }
               }
@@ -4952,21 +4931,21 @@
           "home": "Newcastle United FC",
           "away": "Nottingham Forest FC",
           "date": "2026-12-30T19:30:00Z",
-          "lambda_home": 2.505,
-          "lambda_away": 1.149,
-          "prob_home": 0.6592,
-          "prob_draw": 0.194,
-          "prob_away": 0.1468,
+          "lambda_home": 2.488,
+          "lambda_away": 1.146,
+          "prob_home": 0.6569,
+          "prob_draw": 0.1954,
+          "prob_away": 0.1477,
           "bookmaker": "NL ≈ bet365 (6 stemmen)",
           "has_odds": true,
           "bets": [
             {
               "market": "1X2 Newcastle United FC",
               "type": "1X2",
-              "model_prob": 0.6592,
-              "fair_odd": 1.517,
+              "model_prob": 0.6569,
+              "fair_odd": 1.522,
               "book_odd": 2.137,
-              "ev_pct": 40.87,
+              "ev_pct": 40.39,
               "stake": 15,
               "recommended": true,
               "needs_odd": false
@@ -4974,10 +4953,10 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.8892,
-              "fair_odd": 1.125,
+              "model_prob": 0.8874,
+              "fair_odd": 1.127,
               "book_odd": 1.248,
-              "ev_pct": 10.98,
+              "ev_pct": 10.75,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -4985,10 +4964,10 @@
             {
               "market": "O/U 2.5 Over",
               "type": "O/U",
-              "model_prob": 0.7068,
-              "fair_odd": 1.415,
+              "model_prob": 0.7032,
+              "fair_odd": 1.422,
               "book_odd": 1.774,
-              "ev_pct": 25.38,
+              "ev_pct": 24.75,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -4996,10 +4975,10 @@
             {
               "market": "O/U 3.5 Over",
               "type": "O/U",
-              "model_prob": 0.4963,
-              "fair_odd": 2.015,
+              "model_prob": 0.4919,
+              "fair_odd": 2.033,
               "book_odd": 2.886,
-              "ev_pct": 43.23,
+              "ev_pct": 41.97,
               "stake": 10,
               "recommended": false,
               "needs_odd": false
@@ -5007,10 +4986,10 @@
             {
               "market": "O/U 4.5 Over",
               "type": "O/U",
-              "model_prob": 0.304,
-              "fair_odd": 3.29,
+              "model_prob": 0.3,
+              "fair_odd": 3.333,
               "book_odd": 5.345,
-              "ev_pct": 62.47,
+              "ev_pct": 60.36,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -5021,18 +5000,18 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.538,
+              "base": 1.542,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Newcastle United FC",
-                  "mult": 1.2984,
+                  "mult": 1.2951,
                   "detail": "scoort thuis 2.00 per duel (comp.-gem. 1.54)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Nottingham Forest FC",
-                  "mult": 1.0189,
+                  "mult": 1.0162,
                   "detail": "incasseert uit 1.57 per duel (comp.-gem. 1.54)"
                 },
                 {
@@ -5050,8 +5029,8 @@
                 {
                   "key": "position",
                   "label": "Stand Newcastle United FC",
-                  "mult": 1.0063,
-                  "detail": "9e van 20"
+                  "mult": 1.0021,
+                  "detail": "10e van 20"
                 },
                 {
                   "key": "h2h",
@@ -5088,18 +5067,18 @@
               }
             },
             "away": {
-              "base": 1.258,
+              "base": 1.262,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Nottingham Forest FC",
-                  "mult": 1.0119,
+                  "mult": 1.0087,
                   "detail": "scoort uit 1.27 per duel (comp.-gem. 1.26)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Newcastle United FC",
-                  "mult": 0.9913,
+                  "mult": 0.9881,
                   "detail": "incasseert thuis 1.25 per duel (comp.-gem. 1.26)"
                 },
                 {
@@ -5148,35 +5127,35 @@
                 "explanation": "Niveau: dit seizoen weegt 66% na 16 duels (thuis + uit samen), 34% 2 seizoenen. Thuis/uit-verschil komt uit 2 seizoenen."
               }
             },
-            "league_avg_total": 2.796,
+            "league_avg_total": 2.804,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.6592,
+                "p": 0.6569,
                 "odd": 2.137
               },
               "draw": {
-                "p": 0.194,
+                "p": 0.1954,
                 "odd": 3.528
               },
               "away": {
-                "p": 0.1468,
+                "p": 0.1477,
                 "odd": 3.228
               }
             },
             "dc": {
               "1X": {
-                "p": 0.8532,
+                "p": 0.8523,
                 "odd": 1.335
               },
               "X2": {
-                "p": 0.3408,
+                "p": 0.3431,
                 "odd": 1.7
               },
               "12": {
-                "p": 0.806,
+                "p": 0.8046,
                 "odd": 1.282
               }
             },
@@ -5184,61 +5163,61 @@
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.9644,
+                  "p": 0.9638,
                   "odd": 1.047
                 },
                 "under": {
-                  "p": 0.0356,
+                  "p": 0.0362,
                   "odd": 10.607
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.8892,
+                  "p": 0.8874,
                   "odd": 1.248
                 },
                 "under": {
-                  "p": 0.1108,
+                  "p": 0.1126,
                   "odd": 3.938
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.7068,
+                  "p": 0.7032,
                   "odd": 1.774
                 },
                 "under": {
-                  "p": 0.2932,
+                  "p": 0.2968,
                   "odd": 2.028
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.4963,
+                  "p": 0.4919,
                   "odd": 2.886
                 },
                 "under": {
-                  "p": 0.5037,
+                  "p": 0.5081,
                   "odd": 1.405
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.304,
+                  "p": 0.3,
                   "odd": 5.345
                 },
                 "under": {
-                  "p": 0.696,
+                  "p": 0.7,
                   "odd": 1.147
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.1634,
+                  "p": 0.1605,
                   "odd": 8.93
                 },
                 "under": {
-                  "p": 0.8366,
+                  "p": 0.8395,
                   "odd": 1.048
                 }
               }
@@ -5249,21 +5228,21 @@
           "home": "Manchester United FC",
           "away": "Sunderland AFC",
           "date": "2026-12-30T19:30:00Z",
-          "lambda_home": 1.69,
-          "lambda_away": 1.053,
-          "prob_home": 0.508,
-          "prob_draw": 0.2709,
-          "prob_away": 0.2211,
+          "lambda_home": 1.686,
+          "lambda_away": 1.05,
+          "prob_home": 0.5078,
+          "prob_draw": 0.2714,
+          "prob_away": 0.2208,
           "bookmaker": "NL ≈ bet365 (6 stemmen)",
           "has_odds": true,
           "bets": [
             {
               "market": "1X2 Gelijkspel",
               "type": "1X2",
-              "model_prob": 0.2709,
-              "fair_odd": 3.691,
+              "model_prob": 0.2714,
+              "fair_odd": 3.685,
               "book_odd": 4.097,
-              "ev_pct": 11.0,
+              "ev_pct": 11.18,
               "stake": 5,
               "recommended": true,
               "needs_odd": false
@@ -5271,10 +5250,10 @@
             {
               "market": "1X2 Sunderland AFC",
               "type": "1X2",
-              "model_prob": 0.2211,
-              "fair_odd": 4.523,
+              "model_prob": 0.2208,
+              "fair_odd": 4.529,
               "book_odd": 4.759,
-              "ev_pct": 5.21,
+              "ev_pct": 5.09,
               "stake": 5,
               "recommended": true,
               "needs_odd": false
@@ -5282,10 +5261,10 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.774,
-              "fair_odd": 1.292,
+              "model_prob": 0.7727,
+              "fair_odd": 1.294,
               "book_odd": 1.21,
-              "ev_pct": -6.34,
+              "ev_pct": -6.5,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5293,10 +5272,10 @@
             {
               "market": "O/U 1.5 Under",
               "type": "O/U",
-              "model_prob": 0.226,
-              "fair_odd": 4.425,
+              "model_prob": 0.2273,
+              "fair_odd": 4.399,
               "book_odd": 4.306,
-              "ev_pct": -2.69,
+              "ev_pct": -2.12,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -5304,10 +5283,10 @@
             {
               "market": "O/U 2.5 Under",
               "type": "O/U",
-              "model_prob": 0.483,
-              "fair_odd": 2.07,
+              "model_prob": 0.4849,
+              "fair_odd": 2.062,
               "book_odd": 2.204,
-              "ev_pct": 6.46,
+              "ev_pct": 6.87,
               "stake": 10,
               "recommended": true,
               "needs_odd": false
@@ -5315,10 +5294,10 @@
             {
               "market": "O/U 3.5 Under",
               "type": "O/U",
-              "model_prob": 0.7045,
-              "fair_odd": 1.419,
+              "model_prob": 0.7062,
+              "fair_odd": 1.416,
               "book_odd": 1.49,
-              "ev_pct": 4.97,
+              "ev_pct": 5.22,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5326,10 +5305,10 @@
             {
               "market": "O/U 4.5 Under",
               "type": "O/U",
-              "model_prob": 0.8564,
-              "fair_odd": 1.168,
+              "model_prob": 0.8575,
+              "fair_odd": 1.166,
               "book_odd": 1.19,
-              "ev_pct": 1.91,
+              "ev_pct": 2.05,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5337,10 +5316,10 @@
             {
               "market": "O/U 5.5 Under",
               "type": "O/U",
-              "model_prob": 0.9397,
-              "fair_odd": 1.064,
+              "model_prob": 0.9403,
+              "fair_odd": 1.063,
               "book_odd": 1.065,
-              "ev_pct": 0.08,
+              "ev_pct": 0.15,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5351,18 +5330,18 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.538,
+              "base": 1.542,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Manchester United FC",
-                  "mult": 0.9954,
+                  "mult": 0.9929,
                   "detail": "scoort thuis 1.53 per duel (comp.-gem. 1.54)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Sunderland AFC",
-                  "mult": 1.0481,
+                  "mult": 1.0454,
                   "detail": "incasseert uit 1.61 per duel (comp.-gem. 1.54)"
                 },
                 {
@@ -5398,7 +5377,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 1.0659,
+                  "mult": 1.0661,
                   "detail": "aanval Manchester United FC -0.02 · verdediging Sunderland AFC +0.13"
                 },
                 {
@@ -5418,18 +5397,18 @@
               }
             },
             "away": {
-              "base": 1.258,
+              "base": 1.262,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Sunderland AFC",
-                  "mult": 0.6256,
+                  "mult": 0.6236,
                   "detail": "scoort uit 0.79 per duel (comp.-gem. 1.26)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Manchester United FC",
-                  "mult": 1.5167,
+                  "mult": 1.5119,
                   "detail": "incasseert thuis 1.91 per duel (comp.-gem. 1.26)"
                 },
                 {
@@ -5459,7 +5438,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 0.9634,
+                  "mult": 0.9633,
                   "detail": "aanval Sunderland AFC -0.09 · verdediging Manchester United FC +0.05"
                 },
                 {
@@ -5478,35 +5457,35 @@
                 "explanation": "Niveau: dit seizoen weegt 67% na 17 duels (thuis + uit samen), 33% prior_thin. Thuis/uit-verschil komt uit prior_thin."
               }
             },
-            "league_avg_total": 2.796,
+            "league_avg_total": 2.804,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.508,
+                "p": 0.5078,
                 "odd": 1.634
               },
               "draw": {
-                "p": 0.2709,
+                "p": 0.2714,
                 "odd": 4.097
               },
               "away": {
-                "p": 0.2211,
+                "p": 0.2208,
                 "odd": 4.759
               }
             },
             "dc": {
               "1X": {
-                "p": 0.7789,
+                "p": 0.7792,
                 "odd": 1.185
               },
               "X2": {
-                "p": 0.492,
+                "p": 0.4922,
                 "odd": 2.202
               },
               "12": {
-                "p": 0.7291,
+                "p": 0.7286,
                 "odd": 1.225
               }
             },
@@ -5514,61 +5493,61 @@
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.9208,
+                  "p": 0.9202,
                   "odd": 1.038
                 },
                 "under": {
-                  "p": 0.0792,
+                  "p": 0.0798,
                   "odd": 11.773
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.774,
+                  "p": 0.7727,
                   "odd": 1.21
                 },
                 "under": {
-                  "p": 0.226,
+                  "p": 0.2273,
                   "odd": 4.306
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.517,
+                  "p": 0.5151,
                   "odd": 1.661
                 },
                 "under": {
-                  "p": 0.483,
+                  "p": 0.4849,
                   "odd": 2.204
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.2955,
+                  "p": 0.2938,
                   "odd": 2.585
                 },
                 "under": {
-                  "p": 0.7045,
+                  "p": 0.7062,
                   "odd": 1.49
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.1436,
+                  "p": 0.1425,
                   "odd": 4.611
                 },
                 "under": {
-                  "p": 0.8564,
+                  "p": 0.8575,
                   "odd": 1.19
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.0603,
+                  "p": 0.0597,
                   "odd": 7.976
                 },
                 "under": {
-                  "p": 0.9397,
+                  "p": 0.9403,
                   "odd": 1.065
                 }
               }
@@ -5579,21 +5558,21 @@
           "home": "Crystal Palace FC",
           "away": "AFC Bournemouth",
           "date": "2026-12-30T19:30:00Z",
-          "lambda_home": 1.402,
-          "lambda_away": 2.338,
-          "prob_home": 0.212,
-          "prob_draw": 0.2143,
-          "prob_away": 0.5737,
+          "lambda_home": 1.399,
+          "lambda_away": 2.331,
+          "prob_home": 0.2122,
+          "prob_draw": 0.2149,
+          "prob_away": 0.573,
           "bookmaker": "NL ≈ bet365 (6 stemmen)",
           "has_odds": true,
           "bets": [
             {
               "market": "1X2 AFC Bournemouth",
               "type": "1X2",
-              "model_prob": 0.5737,
-              "fair_odd": 1.743,
-              "book_odd": 1.961,
-              "ev_pct": 12.49,
+              "model_prob": 0.573,
+              "fair_odd": 1.745,
+              "book_odd": 1.951,
+              "ev_pct": 11.79,
               "stake": 15,
               "recommended": true,
               "needs_odd": false
@@ -5601,10 +5580,10 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.8976,
-              "fair_odd": 1.114,
+              "model_prob": 0.8967,
+              "fair_odd": 1.115,
               "book_odd": 1.21,
-              "ev_pct": 8.61,
+              "ev_pct": 8.5,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5612,10 +5591,10 @@
             {
               "market": "O/U 2.5 Over",
               "type": "O/U",
-              "model_prob": 0.7214,
-              "fair_odd": 1.386,
+              "model_prob": 0.7196,
+              "fair_odd": 1.39,
               "book_odd": 1.651,
-              "ev_pct": 19.1,
+              "ev_pct": 18.8,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -5623,10 +5602,10 @@
             {
               "market": "O/U 3.5 Over",
               "type": "O/U",
-              "model_prob": 0.5143,
-              "fair_odd": 1.944,
-              "book_odd": 2.585,
-              "ev_pct": 32.95,
+              "model_prob": 0.512,
+              "fair_odd": 1.953,
+              "book_odd": 2.579,
+              "ev_pct": 32.05,
               "stake": 10,
               "recommended": false,
               "needs_odd": false
@@ -5634,10 +5613,10 @@
             {
               "market": "O/U 4.5 Over",
               "type": "O/U",
-              "model_prob": 0.3206,
-              "fair_odd": 3.119,
+              "model_prob": 0.3185,
+              "fair_odd": 3.14,
               "book_odd": 4.51,
-              "ev_pct": 44.61,
+              "ev_pct": 43.65,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -5648,18 +5627,18 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.538,
+              "base": 1.542,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Crystal Palace FC",
-                  "mult": 0.9077,
+                  "mult": 0.9053,
                   "detail": "scoort thuis 1.40 per duel (comp.-gem. 1.54)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging AFC Bournemouth",
-                  "mult": 1.1235,
+                  "mult": 1.1206,
                   "detail": "incasseert uit 1.73 per duel (comp.-gem. 1.54)"
                 },
                 {
@@ -5715,18 +5694,18 @@
               }
             },
             "away": {
-              "base": 1.258,
+              "base": 1.262,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval AFC Bournemouth",
-                  "mult": 1.163,
+                  "mult": 1.1593,
                   "detail": "scoort uit 1.46 per duel (comp.-gem. 1.26)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Crystal Palace FC",
-                  "mult": 1.5541,
+                  "mult": 1.5491,
                   "detail": "incasseert thuis 1.96 per duel (comp.-gem. 1.26)"
                 },
                 {
@@ -5756,7 +5735,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 1.0174,
+                  "mult": 1.0175,
                   "detail": "aanval AFC Bournemouth -0.02 · verdediging Crystal Palace FC +0.06"
                 },
                 {
@@ -5775,35 +5754,35 @@
                 "explanation": "Niveau: dit seizoen weegt 67% na 17 duels (thuis + uit samen), 33% 2 seizoenen. Thuis/uit-verschil komt uit 2 seizoenen."
               }
             },
-            "league_avg_total": 2.796,
+            "league_avg_total": 2.804,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.212,
-                "odd": 3.558
+                "p": 0.2122,
+                "odd": 3.583
               },
               "draw": {
-                "p": 0.2143,
+                "p": 0.2149,
                 "odd": 3.749
               },
               "away": {
-                "p": 0.5737,
-                "odd": 1.961
+                "p": 0.573,
+                "odd": 1.951
               }
             },
             "dc": {
               "1X": {
-                "p": 0.4263,
-                "odd": 1.802
+                "p": 0.427,
+                "odd": 1.807
               },
               "X2": {
-                "p": 0.788,
-                "odd": 1.29
+                "p": 0.7878,
+                "odd": 1.285
               },
               "12": {
-                "p": 0.7857,
+                "p": 0.7851,
                 "odd": 1.257
               }
             },
@@ -5811,61 +5790,61 @@
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.9661,
+                  "p": 0.9658,
                   "odd": 1.038
                 },
                 "under": {
-                  "p": 0.0339,
+                  "p": 0.0342,
                   "odd": 11.773
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.8976,
+                  "p": 0.8967,
                   "odd": 1.21
                 },
                 "under": {
-                  "p": 0.1024,
+                  "p": 0.1033,
                   "odd": 4.398
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.7214,
+                  "p": 0.7196,
                   "odd": 1.651
                 },
                 "under": {
-                  "p": 0.2786,
-                  "odd": 2.219
+                  "p": 0.2804,
+                  "odd": 2.214
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.5143,
-                  "odd": 2.585
+                  "p": 0.512,
+                  "odd": 2.579
                 },
                 "under": {
-                  "p": 0.4857,
+                  "p": 0.488,
                   "odd": 1.501
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.3206,
+                  "p": 0.3185,
                   "odd": 4.51
                 },
                 "under": {
-                  "p": 0.6794,
+                  "p": 0.6815,
                   "odd": 1.195
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.1758,
+                  "p": 0.1742,
                   "odd": 7.726
                 },
                 "under": {
-                  "p": 0.8242,
+                  "p": 0.8258,
                   "odd": 1.065
                 }
               }
@@ -5876,21 +5855,21 @@
           "home": "Aston Villa FC",
           "away": "Liverpool FC",
           "date": "2026-12-30T20:15:00Z",
-          "lambda_home": 2.087,
-          "lambda_away": 1.546,
-          "prob_home": 0.4916,
-          "prob_draw": 0.233,
-          "prob_away": 0.2754,
+          "lambda_home": 2.082,
+          "lambda_away": 1.541,
+          "prob_home": 0.4914,
+          "prob_draw": 0.2335,
+          "prob_away": 0.2751,
           "bookmaker": "NL ≈ bet365 (6 stemmen)",
           "has_odds": true,
           "bets": [
             {
               "market": "1X2 Aston Villa FC",
               "type": "1X2",
-              "model_prob": 0.4916,
-              "fair_odd": 2.034,
+              "model_prob": 0.4914,
+              "fair_odd": 2.035,
               "book_odd": 2.614,
-              "ev_pct": 28.5,
+              "ev_pct": 28.46,
               "stake": 10,
               "recommended": true,
               "needs_odd": false
@@ -5898,10 +5877,10 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.8886,
-              "fair_odd": 1.125,
+              "model_prob": 0.8877,
+              "fair_odd": 1.126,
               "book_odd": 1.127,
-              "ev_pct": 0.15,
+              "ev_pct": 0.05,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5909,10 +5888,10 @@
             {
               "market": "O/U 2.5 Over",
               "type": "O/U",
-              "model_prob": 0.7031,
-              "fair_odd": 1.422,
+              "model_prob": 0.7014,
+              "fair_odd": 1.426,
               "book_odd": 1.44,
-              "ev_pct": 1.24,
+              "ev_pct": 0.99,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5920,10 +5899,10 @@
             {
               "market": "O/U 3.5 Over",
               "type": "O/U",
-              "model_prob": 0.4918,
-              "fair_odd": 2.033,
+              "model_prob": 0.4897,
+              "fair_odd": 2.042,
               "book_odd": 2.064,
-              "ev_pct": 1.51,
+              "ev_pct": 1.08,
               "stake": 10,
               "recommended": false,
               "needs_odd": false
@@ -5931,10 +5910,10 @@
             {
               "market": "O/U 4.5 Over",
               "type": "O/U",
-              "model_prob": 0.2999,
-              "fair_odd": 3.334,
+              "model_prob": 0.298,
+              "fair_odd": 3.356,
               "book_odd": 3.407,
-              "ev_pct": 2.18,
+              "ev_pct": 1.53,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -5942,10 +5921,10 @@
             {
               "market": "O/U 4.5 Under",
               "type": "O/U",
-              "model_prob": 0.7001,
-              "fair_odd": 1.428,
+              "model_prob": 0.702,
+              "fair_odd": 1.425,
               "book_odd": 1.308,
-              "ev_pct": -8.43,
+              "ev_pct": -8.18,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5953,10 +5932,10 @@
             {
               "market": "O/U 5.5 Under",
               "type": "O/U",
-              "model_prob": 0.8395,
-              "fair_odd": 1.191,
+              "model_prob": 0.8409,
+              "fair_odd": 1.189,
               "book_odd": 1.127,
-              "ev_pct": -5.39,
+              "ev_pct": -5.23,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5967,18 +5946,18 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.538,
+              "base": 1.542,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Aston Villa FC",
-                  "mult": 1.3485,
+                  "mult": 1.345,
                   "detail": "scoort thuis 2.07 per duel (comp.-gem. 1.54)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Liverpool FC",
-                  "mult": 0.868,
+                  "mult": 0.8658,
                   "detail": "incasseert uit 1.33 per duel (comp.-gem. 1.54)"
                 },
                 {
@@ -6014,7 +5993,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 1.0457,
+                  "mult": 1.0458,
                   "detail": "aanval Aston Villa FC -0.08 · verdediging Liverpool FC +0.17"
                 },
                 {
@@ -6034,18 +6013,18 @@
               }
             },
             "away": {
-              "base": 1.258,
+              "base": 1.262,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Liverpool FC",
-                  "mult": 1.1836,
+                  "mult": 1.1799,
                   "detail": "scoort uit 1.49 per duel (comp.-gem. 1.26)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Aston Villa FC",
-                  "mult": 0.9348,
+                  "mult": 0.9319,
                   "detail": "incasseert thuis 1.18 per duel (comp.-gem. 1.26)"
                 },
                 {
@@ -6075,7 +6054,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 1.0356,
+                  "mult": 1.0358,
                   "detail": "aanval Liverpool FC -0.06 · verdediging Aston Villa FC +0.11"
                 },
                 {
@@ -6094,35 +6073,35 @@
                 "explanation": "Niveau: dit seizoen weegt 67% na 17 duels (thuis + uit samen), 33% 2 seizoenen. Thuis/uit-verschil komt uit 2 seizoenen."
               }
             },
-            "league_avg_total": 2.796,
+            "league_avg_total": 2.804,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.4916,
+                "p": 0.4914,
                 "odd": 2.614
               },
               "draw": {
-                "p": 0.233,
+                "p": 0.2335,
                 "odd": 3.821
               },
               "away": {
-                "p": 0.2754,
+                "p": 0.2751,
                 "odd": 2.381
               }
             },
             "dc": {
               "1X": {
-                "p": 0.7246,
+                "p": 0.7249,
                 "odd": 1.561
               },
               "X2": {
-                "p": 0.5084,
+                "p": 0.5086,
                 "odd": 1.47
               },
               "12": {
-                "p": 0.767,
+                "p": 0.7665,
                 "odd": 1.253
               }
             },
@@ -6130,61 +6109,61 @@
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.9625,
+                  "p": 0.9622,
                   "odd": 1.025
                 },
                 "under": {
-                  "p": 0.0375,
+                  "p": 0.0378,
                   "odd": 13.947
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.8886,
+                  "p": 0.8877,
                   "odd": 1.127
                 },
                 "under": {
-                  "p": 0.1114,
+                  "p": 0.1123,
                   "odd": 5.896
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.7031,
+                  "p": 0.7014,
                   "odd": 1.44
                 },
                 "under": {
-                  "p": 0.2969,
+                  "p": 0.2986,
                   "odd": 2.76
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.4918,
+                  "p": 0.4897,
                   "odd": 2.064
                 },
                 "under": {
-                  "p": 0.5082,
+                  "p": 0.5103,
                   "odd": 1.752
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.2999,
+                  "p": 0.298,
                   "odd": 3.407
                 },
                 "under": {
-                  "p": 0.7001,
+                  "p": 0.702,
                   "odd": 1.308
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.1605,
+                  "p": 0.1591,
                   "odd": 6.012
                 },
                 "under": {
-                  "p": 0.8395,
+                  "p": 0.8409,
                   "odd": 1.127
                 }
               }
@@ -6195,21 +6174,21 @@
           "home": "Ipswich Town FC",
           "away": "Chelsea FC",
           "date": "2026-12-30T20:15:00Z",
-          "lambda_home": 1.011,
-          "lambda_away": 2.646,
-          "prob_home": 0.1119,
-          "prob_draw": 0.1753,
-          "prob_away": 0.7128,
+          "lambda_home": 1.009,
+          "lambda_away": 2.66,
+          "prob_home": 0.1105,
+          "prob_draw": 0.1739,
+          "prob_away": 0.7156,
           "bookmaker": "NL ≈ bet365 (6 stemmen)",
           "has_odds": true,
           "bets": [
             {
               "market": "1X2 Chelsea FC",
               "type": "1X2",
-              "model_prob": 0.7128,
-              "fair_odd": 1.403,
-              "book_odd": 1.623,
-              "ev_pct": 15.68,
+              "model_prob": 0.7156,
+              "fair_odd": 1.398,
+              "book_odd": 1.59,
+              "ev_pct": 13.77,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -6217,10 +6196,10 @@
             {
               "market": "O/U 1.5 Over",
               "type": "O/U",
-              "model_prob": 0.8888,
-              "fair_odd": 1.125,
+              "model_prob": 0.8898,
+              "fair_odd": 1.124,
               "book_odd": 1.177,
-              "ev_pct": 4.61,
+              "ev_pct": 4.73,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -6228,10 +6207,10 @@
             {
               "market": "O/U 2.5 Over",
               "type": "O/U",
-              "model_prob": 0.7073,
-              "fair_odd": 1.414,
-              "book_odd": 1.563,
-              "ev_pct": 10.54,
+              "model_prob": 0.7092,
+              "fair_odd": 1.41,
+              "book_odd": 1.566,
+              "ev_pct": 11.06,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -6239,10 +6218,10 @@
             {
               "market": "O/U 3.5 Over",
               "type": "O/U",
-              "model_prob": 0.4969,
-              "fair_odd": 2.013,
-              "book_odd": 2.394,
-              "ev_pct": 18.95,
+              "model_prob": 0.4992,
+              "fair_odd": 2.003,
+              "book_odd": 2.398,
+              "ev_pct": 19.72,
               "stake": 10,
               "recommended": false,
               "needs_odd": false
@@ -6250,10 +6229,10 @@
             {
               "market": "O/U 4.5 Over",
               "type": "O/U",
-              "model_prob": 0.3045,
-              "fair_odd": 3.284,
+              "model_prob": 0.3067,
+              "fair_odd": 3.261,
               "book_odd": 4.115,
-              "ev_pct": 25.3,
+              "ev_pct": 26.2,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -6261,10 +6240,10 @@
             {
               "market": "O/U 5.5 Under",
               "type": "O/U",
-              "model_prob": 0.8362,
-              "fair_odd": 1.196,
+              "model_prob": 0.8346,
+              "fair_odd": 1.198,
               "book_odd": 1.085,
-              "ev_pct": -9.27,
+              "ev_pct": -9.44,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -6275,18 +6254,18 @@
           "notes": [],
           "lambda_factors": {
             "home": {
-              "base": 1.538,
+              "base": 1.542,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Ipswich Town FC",
-                  "mult": 0.5247,
+                  "mult": 0.5233,
                   "detail": "scoort thuis 0.81 per duel (comp.-gem. 1.54)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Chelsea FC",
-                  "mult": 1.1801,
+                  "mult": 1.177,
                   "detail": "incasseert uit 1.81 per duel (comp.-gem. 1.54)"
                 },
                 {
@@ -6342,18 +6321,18 @@
               }
             },
             "away": {
-              "base": 1.258,
+              "base": 1.262,
               "factors": [
                 {
                   "key": "attack",
                   "label": "Aanval Chelsea FC",
-                  "mult": 1.3951,
+                  "mult": 1.3906,
                   "detail": "scoort uit 1.75 per duel (comp.-gem. 1.26)"
                 },
                 {
                   "key": "opp_defense",
                   "label": "Verdediging Ipswich Town FC",
-                  "mult": 1.7878,
+                  "mult": 1.7821,
                   "detail": "incasseert thuis 2.25 per duel (comp.-gem. 1.26)"
                 },
                 {
@@ -6365,8 +6344,8 @@
                 {
                   "key": "position",
                   "label": "Stand Chelsea FC",
-                  "mult": 1.0021,
-                  "detail": "10e van 20"
+                  "mult": 1.0105,
+                  "detail": "8e van 20"
                 },
                 {
                   "key": "h2h",
@@ -6383,7 +6362,7 @@
                 {
                   "key": "absences",
                   "label": "Aan-/afwezigen",
-                  "mult": 0.9939,
+                  "mult": 0.994,
                   "detail": "aanval Chelsea FC -0.04 · verdediging Ipswich Town FC +0.02"
                 },
                 {
@@ -6402,35 +6381,35 @@
                 "explanation": "Niveau: dit seizoen weegt 66% na 16 duels (thuis + uit samen), 34% 2 seizoenen. Thuis/uit-verschil komt uit 2 seizoenen."
               }
             },
-            "league_avg_total": 2.796,
+            "league_avg_total": 2.804,
             "check_ok": true
           },
           "markten": {
             "1x2": {
               "home": {
-                "p": 0.1119,
-                "odd": 4.716
+                "p": 0.1105,
+                "odd": 4.938
               },
               "draw": {
-                "p": 0.1753,
-                "odd": 4.297
+                "p": 0.1739,
+                "odd": 4.397
               },
               "away": {
-                "p": 0.7128,
-                "odd": 1.623
+                "p": 0.7156,
+                "odd": 1.59
               }
             },
             "dc": {
               "1X": {
-                "p": 0.2872,
-                "odd": 2.224
+                "p": 0.2844,
+                "odd": 2.294
               },
               "X2": {
-                "p": 0.8881,
-                "odd": 1.185
+                "p": 0.8895,
+                "odd": 1.175
               },
               "12": {
-                "p": 0.8247,
+                "p": 0.8261,
                 "odd": 1.203
               }
             },
@@ -6438,61 +6417,61 @@
             "ou": {
               "0.5": {
                 "over": {
-                  "p": 0.9652,
+                  "p": 0.9656,
                   "odd": 1.027
                 },
                 "under": {
-                  "p": 0.0348,
-                  "odd": 13.531
+                  "p": 0.0344,
+                  "odd": 13.654
                 }
               },
               "1.5": {
                 "over": {
-                  "p": 0.8888,
+                  "p": 0.8898,
                   "odd": 1.177
                 },
                 "under": {
-                  "p": 0.1112,
-                  "odd": 4.821
+                  "p": 0.1102,
+                  "odd": 4.843
                 }
               },
               "2.5": {
                 "over": {
-                  "p": 0.7073,
-                  "odd": 1.563
+                  "p": 0.7092,
+                  "odd": 1.566
                 },
                 "under": {
-                  "p": 0.2927,
-                  "odd": 2.399
+                  "p": 0.2908,
+                  "odd": 2.394
                 }
               },
               "3.5": {
                 "over": {
-                  "p": 0.4969,
-                  "odd": 2.394
+                  "p": 0.4992,
+                  "odd": 2.398
                 },
                 "under": {
-                  "p": 0.5031,
-                  "odd": 1.571
+                  "p": 0.5008,
+                  "odd": 1.568
                 }
               },
               "4.5": {
                 "over": {
-                  "p": 0.3045,
+                  "p": 0.3067,
                   "odd": 4.115
                 },
                 "under": {
-                  "p": 0.6955,
+                  "p": 0.6933,
                   "odd": 1.225
                 }
               },
               "5.5": {
                 "over": {
-                  "p": 0.1638,
-                  "odd": 7.446
+                  "p": 0.1654,
+                  "odd": 7.121
                 },
                 "under": {
-                  "p": 0.8362,
+                  "p": 0.8346,
                   "odd": 1.085
                 }
               }
@@ -6824,7 +6803,8 @@
                 }
               }
             }
-          }
+          },
+          "frozen": true
         },
         {
           "home": "CS Marítimo",
@@ -6843,8 +6823,8 @@
               "type": "1X2",
               "model_prob": 0.7066,
               "fair_odd": 1.415,
-              "book_odd": 1.595,
-              "ev_pct": 12.71,
+              "book_odd": 1.663,
+              "ev_pct": 17.51,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -7046,29 +7026,29 @@
             "1x2": {
               "home": {
                 "p": 0.1085,
-                "odd": 4.996
+                "odd": 4.709
               },
               "draw": {
                 "p": 0.1849,
-                "odd": 3.793
+                "odd": 3.7
               },
               "away": {
                 "p": 0.7066,
-                "odd": 1.595
+                "odd": 1.663
               }
             },
             "dc": {
               "1X": {
                 "p": 0.2934,
-                "odd": 2.176
+                "odd": 2.086
               },
               "X2": {
                 "p": 0.8915,
-                "odd": 1.163
+                "odd": 1.183
               },
               "12": {
                 "p": 0.8151,
-                "odd": 1.235
+                "odd": 1.249
               }
             },
             "bron": "nl",
@@ -7080,7 +7060,7 @@
                 },
                 "under": {
                   "p": 0.0442,
-                  "odd": 9.097
+                  "odd": 9.364
                 }
               },
               "1.5": {
