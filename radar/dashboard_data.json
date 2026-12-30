@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:04:19.122834+00:00",
+  "generated_at": "2026-12-30T16:33:44.663409+00:00",
   "ev_threshold_pct": 5.0,
   "beslisregels": {
     "versie": 1,
@@ -4293,12 +4293,23 @@
           "has_odds": true,
           "bets": [
             {
+              "market": "1X2 Gelijkspel",
+              "type": "1X2",
+              "model_prob": 0.2091,
+              "fair_odd": 4.782,
+              "book_odd": 4.394,
+              "ev_pct": -8.12,
+              "stake": 5,
+              "recommended": false,
+              "needs_odd": false
+            },
+            {
               "market": "1X2 Arsenal FC",
               "type": "1X2",
               "model_prob": 0.706,
               "fair_odd": 1.416,
-              "book_odd": 1.505,
-              "ev_pct": 6.25,
+              "book_odd": 1.49,
+              "ev_pct": 5.19,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -4509,29 +4520,29 @@
             "1x2": {
               "home": {
                 "p": 0.0849,
-                "odd": 6.591
+                "odd": 6.904
               },
               "draw": {
                 "p": 0.2091,
-                "odd": 4.247
+                "odd": 4.394
               },
               "away": {
                 "p": 0.706,
-                "odd": 1.505
+                "odd": 1.49
               }
             },
             "dc": {
               "1X": {
                 "p": 0.294,
-                "odd": 2.533
+                "odd": 2.622
               },
               "X2": {
                 "p": 0.9151,
-                "odd": 1.127
+                "odd": 1.123
               },
               "12": {
                 "p": 0.7909,
-                "odd": 1.222
+                "odd": 1.217
               }
             },
             "bron": "nl",
@@ -4543,7 +4554,7 @@
                 },
                 "under": {
                   "p": 0.0809,
-                  "odd": 9.996
+                  "odd": 9.768
                 }
               },
               "1.5": {
@@ -4569,7 +4580,7 @@
               "3.5": {
                 "over": {
                   "p": 0.2778,
-                  "odd": 3.186
+                  "odd": 3.211
                 },
                 "under": {
                   "p": 0.7222,
@@ -4589,7 +4600,7 @@
               "5.5": {
                 "over": {
                   "p": 0.0538,
-                  "odd": 11.868
+                  "odd": 12.024
                 },
                 "under": {
                   "p": 0.9462,
@@ -4616,8 +4627,8 @@
               "type": "1X2",
               "model_prob": 0.687,
               "fair_odd": 1.456,
-              "book_odd": 1.692,
-              "ev_pct": 16.24,
+              "book_odd": 1.699,
+              "ev_pct": 16.72,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -4649,8 +4660,8 @@
               "type": "O/U",
               "model_prob": 0.3911,
               "fair_odd": 2.557,
-              "book_odd": 2.513,
-              "ev_pct": -1.71,
+              "book_odd": 2.508,
+              "ev_pct": -1.91,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -4671,8 +4682,8 @@
               "type": "O/U",
               "model_prob": 0.6089,
               "fair_odd": 1.642,
-              "book_odd": 1.535,
-              "ev_pct": -6.54,
+              "book_odd": 1.537,
+              "ev_pct": -6.41,
               "stake": 15,
               "recommended": false,
               "needs_odd": false
@@ -4841,21 +4852,21 @@
             "1x2": {
               "home": {
                 "p": 0.1136,
-                "odd": 4.619
+                "odd": 4.57
               },
               "draw": {
                 "p": 0.1994,
-                "odd": 4.111
+                "odd": 4.122
               },
               "away": {
                 "p": 0.687,
-                "odd": 1.692
+                "odd": 1.699
               }
             },
             "dc": {
               "1X": {
                 "p": 0.313,
-                "odd": 2.131
+                "odd": 2.126
               },
               "X2": {
                 "p": 0.8864,
@@ -4863,7 +4874,7 @@
               },
               "12": {
                 "p": 0.8006,
-                "odd": 1.237
+                "odd": 1.242
               }
             },
             "bron": "nl",
@@ -4901,11 +4912,11 @@
               "3.5": {
                 "over": {
                   "p": 0.3911,
-                  "odd": 2.513
+                  "odd": 2.508
                 },
                 "under": {
                   "p": 0.6089,
-                  "odd": 1.535
+                  "odd": 1.537
                 }
               },
               "4.5": {
@@ -4948,8 +4959,8 @@
               "type": "1X2",
               "model_prob": 0.6922,
               "fair_odd": 1.445,
-              "book_odd": 1.986,
-              "ev_pct": 37.46,
+              "book_odd": 2.005,
+              "ev_pct": 38.78,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -4959,8 +4970,8 @@
               "type": "O/U",
               "model_prob": 0.8896,
               "fair_odd": 1.124,
-              "book_odd": 1.254,
-              "ev_pct": 11.56,
+              "book_odd": 1.244,
+              "ev_pct": 10.67,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -4970,8 +4981,8 @@
               "type": "O/U",
               "model_prob": 0.7082,
               "fair_odd": 1.412,
-              "book_odd": 1.787,
-              "ev_pct": 26.56,
+              "book_odd": 1.756,
+              "ev_pct": 24.36,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -4981,8 +4992,8 @@
               "type": "O/U",
               "model_prob": 0.4981,
               "fair_odd": 2.008,
-              "book_odd": 2.861,
-              "ev_pct": 42.49,
+              "book_odd": 2.798,
+              "ev_pct": 39.36,
               "stake": 10,
               "recommended": false,
               "needs_odd": false
@@ -4992,8 +5003,8 @@
               "type": "O/U",
               "model_prob": 0.3056,
               "fair_odd": 3.272,
-              "book_odd": 5.344,
-              "ev_pct": 63.31,
+              "book_odd": 5.127,
+              "ev_pct": 56.68,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -5138,29 +5149,29 @@
             "1x2": {
               "home": {
                 "p": 0.6922,
-                "odd": 1.986
+                "odd": 2.005
               },
               "draw": {
                 "p": 0.1827,
-                "odd": 3.631
+                "odd": 3.6
               },
               "away": {
                 "p": 0.1252,
-                "odd": 3.739
+                "odd": 3.685
               }
             },
             "dc": {
               "1X": {
                 "p": 0.8748,
-                "odd": 1.276
+                "odd": 1.281
               },
               "X2": {
                 "p": 0.3078,
-                "odd": 1.817
+                "odd": 1.803
               },
               "12": {
                 "p": 0.8173,
-                "odd": 1.291
+                "odd": 1.296
               }
             },
             "bron": "nl",
@@ -5168,61 +5179,61 @@
               "0.5": {
                 "over": {
                   "p": 0.9651,
-                  "odd": 1.049
+                  "odd": 1.043
                 },
                 "under": {
                   "p": 0.0349,
-                  "odd": 10.869
+                  "odd": 11.022
                 }
               },
               "1.5": {
                 "over": {
                   "p": 0.8896,
-                  "odd": 1.254
+                  "odd": 1.244
                 },
                 "under": {
                   "p": 0.1104,
-                  "odd": 4.002
+                  "odd": 3.975
                 }
               },
               "2.5": {
                 "over": {
                   "p": 0.7082,
-                  "odd": 1.787
+                  "odd": 1.756
                 },
                 "under": {
                   "p": 0.2918,
-                  "odd": 2.054
+                  "odd": 2.089
                 }
               },
               "3.5": {
                 "over": {
                   "p": 0.4981,
-                  "odd": 2.861
+                  "odd": 2.798
                 },
                 "under": {
                   "p": 0.5019,
-                  "odd": 1.425
+                  "odd": 1.445
                 }
               },
               "4.5": {
                 "over": {
                   "p": 0.3056,
-                  "odd": 5.344
+                  "odd": 5.127
                 },
                 "under": {
                   "p": 0.6944,
-                  "odd": 1.159
+                  "odd": 1.165
                 }
               },
               "5.5": {
                 "over": {
                   "p": 0.1646,
-                  "odd": 9.961
+                  "odd": 9.563
                 },
                 "under": {
                   "p": 0.8354,
-                  "odd": 1.049
+                  "odd": 1.059
                 }
               }
             }
@@ -5245,8 +5256,8 @@
               "type": "1X2",
               "model_prob": 0.2558,
               "fair_odd": 3.909,
-              "book_odd": 4.336,
-              "ev_pct": 10.91,
+              "book_odd": 4.385,
+              "ev_pct": 12.16,
               "stake": 5,
               "recommended": true,
               "needs_odd": false
@@ -5256,8 +5267,8 @@
               "type": "1X2",
               "model_prob": 0.1944,
               "fair_odd": 5.144,
-              "book_odd": 5.894,
-              "ev_pct": 14.58,
+              "book_odd": 5.926,
+              "ev_pct": 15.2,
               "stake": 2.5,
               "recommended": true,
               "needs_odd": false
@@ -5289,8 +5300,8 @@
               "type": "O/U",
               "model_prob": 0.32,
               "fair_odd": 3.125,
-              "book_odd": 2.818,
-              "ev_pct": -9.82,
+              "book_odd": 2.839,
+              "ev_pct": -9.15,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -5311,8 +5322,8 @@
               "type": "O/U",
               "model_prob": 0.68,
               "fair_odd": 1.471,
-              "book_odd": 1.445,
-              "ev_pct": -1.74,
+              "book_odd": 1.44,
+              "ev_pct": -2.08,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5333,8 +5344,8 @@
               "type": "O/U",
               "model_prob": 0.9301,
               "fair_odd": 1.075,
-              "book_odd": 1.059,
-              "ev_pct": -1.5,
+              "book_odd": 1.05,
+              "ev_pct": -2.34,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5479,29 +5490,29 @@
             "1x2": {
               "home": {
                 "p": 0.5498,
-                "odd": 1.55
+                "odd": 1.539
               },
               "draw": {
                 "p": 0.2558,
-                "odd": 4.336
+                "odd": 4.385
               },
               "away": {
                 "p": 0.1944,
-                "odd": 5.894
+                "odd": 5.926
               }
             },
             "dc": {
               "1X": {
                 "p": 0.8056,
-                "odd": 1.15
+                "odd": 1.142
               },
               "X2": {
                 "p": 0.4502,
-                "odd": 2.452
+                "odd": 2.497
               },
               "12": {
                 "p": 0.7442,
-                "odd": 1.212
+                "odd": 1.207
               }
             },
             "bron": "nl",
@@ -5513,7 +5524,7 @@
                 },
                 "under": {
                   "p": 0.0717,
-                  "odd": 11.278
+                  "odd": 11.118
                 }
               },
               "1.5": {
@@ -5539,11 +5550,11 @@
               "3.5": {
                 "over": {
                   "p": 0.32,
-                  "odd": 2.818
+                  "odd": 2.839
                 },
                 "under": {
                   "p": 0.68,
-                  "odd": 1.445
+                  "odd": 1.44
                 }
               },
               "4.5": {
@@ -5563,7 +5574,7 @@
                 },
                 "under": {
                   "p": 0.9301,
-                  "odd": 1.059
+                  "odd": 1.05
                 }
               }
             }
@@ -5586,8 +5597,8 @@
               "type": "1X2",
               "model_prob": 0.5506,
               "fair_odd": 1.816,
-              "book_odd": 2.017,
-              "ev_pct": 11.05,
+              "book_odd": 2.033,
+              "ev_pct": 11.93,
               "stake": 15,
               "recommended": true,
               "needs_odd": false
@@ -5597,8 +5608,8 @@
               "type": "O/U",
               "model_prob": 0.8953,
               "fair_odd": 1.117,
-              "book_odd": 1.255,
-              "ev_pct": 12.37,
+              "book_odd": 1.254,
+              "ev_pct": 12.28,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5630,8 +5641,8 @@
               "type": "O/U",
               "model_prob": 0.3152,
               "fair_odd": 3.173,
-              "book_odd": 5.57,
-              "ev_pct": 75.56,
+              "book_odd": 5.479,
+              "ev_pct": 72.7,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -5776,29 +5787,29 @@
             "1x2": {
               "home": {
                 "p": 0.2293,
-                "odd": 3.593
+                "odd": 3.598
               },
               "draw": {
                 "p": 0.2202,
-                "odd": 3.568
+                "odd": 3.575
               },
               "away": {
                 "p": 0.5506,
-                "odd": 2.017
+                "odd": 2.033
               }
             },
             "dc": {
               "1X": {
                 "p": 0.4494,
-                "odd": 1.792
+                "odd": 1.778
               },
               "X2": {
                 "p": 0.7707,
-                "odd": 1.289
+                "odd": 1.291
               },
               "12": {
                 "p": 0.7798,
-                "odd": 1.291
+                "odd": 1.296
               }
             },
             "bron": "nl",
@@ -5816,11 +5827,11 @@
               "1.5": {
                 "over": {
                   "p": 0.8953,
-                  "odd": 1.255
+                  "odd": 1.254
                 },
                 "under": {
                   "p": 0.1047,
-                  "odd": 3.947
+                  "odd": 4.022
                 }
               },
               "2.5": {
@@ -5830,7 +5841,7 @@
                 },
                 "under": {
                   "p": 0.2833,
-                  "odd": 2.039
+                  "odd": 2.051
                 }
               },
               "3.5": {
@@ -5840,23 +5851,23 @@
                 },
                 "under": {
                   "p": 0.4915,
-                  "odd": 1.406
+                  "odd": 1.416
                 }
               },
               "4.5": {
                 "over": {
                   "p": 0.3152,
-                  "odd": 5.57
+                  "odd": 5.479
                 },
                 "under": {
                   "p": 0.6848,
-                  "odd": 1.153
+                  "odd": 1.156
                 }
               },
               "5.5": {
                 "over": {
                   "p": 0.1717,
-                  "odd": 10.245
+                  "odd": 10.119
                 },
                 "under": {
                   "p": 0.8283,
@@ -5883,8 +5894,8 @@
               "type": "1X2",
               "model_prob": 0.4955,
               "fair_odd": 2.018,
-              "book_odd": 2.494,
-              "ev_pct": 23.59,
+              "book_odd": 2.508,
+              "ev_pct": 24.28,
               "stake": 10,
               "recommended": true,
               "needs_odd": false
@@ -5905,8 +5916,8 @@
               "type": "O/U",
               "model_prob": 0.6968,
               "fair_odd": 1.435,
-              "book_odd": 1.408,
-              "ev_pct": -1.89,
+              "book_odd": 1.41,
+              "ev_pct": -1.76,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5916,8 +5927,8 @@
               "type": "O/U",
               "model_prob": 0.4842,
               "fair_odd": 2.065,
-              "book_odd": 1.996,
-              "ev_pct": -3.35,
+              "book_odd": 2.001,
+              "ev_pct": -3.11,
               "stake": 10,
               "recommended": false,
               "needs_odd": false
@@ -5927,8 +5938,8 @@
               "type": "O/U",
               "model_prob": 0.293,
               "fair_odd": 3.413,
-              "book_odd": 3.248,
-              "ev_pct": -4.82,
+              "book_odd": 3.294,
+              "ev_pct": -3.47,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -5938,8 +5949,8 @@
               "type": "O/U",
               "model_prob": 0.5158,
               "fair_odd": 1.939,
-              "book_odd": 1.835,
-              "ev_pct": -5.35,
+              "book_odd": 1.827,
+              "ev_pct": -5.76,
               "stake": 10,
               "recommended": false,
               "needs_odd": false
@@ -5949,8 +5960,8 @@
               "type": "O/U",
               "model_prob": 0.707,
               "fair_odd": 1.415,
-              "book_odd": 1.35,
-              "ev_pct": -4.56,
+              "book_odd": 1.345,
+              "ev_pct": -4.91,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -5960,8 +5971,8 @@
               "type": "O/U",
               "model_prob": 0.8445,
               "fair_odd": 1.184,
-              "book_odd": 1.149,
-              "ev_pct": -2.97,
+              "book_odd": 1.145,
+              "ev_pct": -3.3,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -6106,21 +6117,21 @@
             "1x2": {
               "home": {
                 "p": 0.4955,
-                "odd": 2.494
+                "odd": 2.508
               },
               "draw": {
                 "p": 0.2339,
-                "odd": 3.802
+                "odd": 3.778
               },
               "away": {
                 "p": 0.2706,
-                "odd": 2.572
+                "odd": 2.582
               }
             },
             "dc": {
               "1X": {
                 "p": 0.7294,
-                "odd": 1.515
+                "odd": 1.51
               },
               "X2": {
                 "p": 0.5045,
@@ -6128,7 +6139,7 @@
               },
               "12": {
                 "p": 0.7661,
-                "odd": 1.267
+                "odd": 1.271
               }
             },
             "bron": "nl",
@@ -6150,13 +6161,13 @@
                 },
                 "under": {
                   "p": 0.1147,
-                  "odd": 6.254
+                  "odd": 6.346
                 }
               },
               "2.5": {
                 "over": {
                   "p": 0.6968,
-                  "odd": 1.408
+                  "odd": 1.41
                 },
                 "under": {
                   "p": 0.3032,
@@ -6166,31 +6177,31 @@
               "3.5": {
                 "over": {
                   "p": 0.4842,
-                  "odd": 1.996
+                  "odd": 2.001
                 },
                 "under": {
                   "p": 0.5158,
-                  "odd": 1.835
+                  "odd": 1.827
                 }
               },
               "4.5": {
                 "over": {
                   "p": 0.293,
-                  "odd": 3.248
+                  "odd": 3.294
                 },
                 "under": {
                   "p": 0.707,
-                  "odd": 1.35
+                  "odd": 1.345
                 }
               },
               "5.5": {
                 "over": {
                   "p": 0.1555,
-                  "odd": 5.598
+                  "odd": 5.648
                 },
                 "under": {
                   "p": 0.8445,
-                  "odd": 1.149
+                  "odd": 1.145
                 }
               }
             }
@@ -6213,8 +6224,8 @@
               "type": "1X2",
               "model_prob": 0.7533,
               "fair_odd": 1.327,
-              "book_odd": 1.679,
-              "ev_pct": 26.48,
+              "book_odd": 1.669,
+              "ev_pct": 25.73,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -6224,8 +6235,8 @@
               "type": "O/U",
               "model_prob": 0.9077,
               "fair_odd": 1.102,
-              "book_odd": 1.265,
-              "ev_pct": 14.83,
+              "book_odd": 1.255,
+              "ev_pct": 13.92,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -6235,8 +6246,8 @@
               "type": "O/U",
               "model_prob": 0.7454,
               "fair_odd": 1.342,
-              "book_odd": 1.802,
-              "ev_pct": 34.33,
+              "book_odd": 1.792,
+              "ev_pct": 33.58,
               "stake": 20,
               "recommended": true,
               "needs_odd": false
@@ -6246,8 +6257,8 @@
               "type": "O/U",
               "model_prob": 0.5449,
               "fair_odd": 1.835,
-              "book_odd": 3.011,
-              "ev_pct": 64.05,
+              "book_odd": 2.961,
+              "ev_pct": 61.33,
               "stake": 15,
               "recommended": false,
               "needs_odd": false
@@ -6403,25 +6414,25 @@
             "1x2": {
               "home": {
                 "p": 0.0929,
-                "odd": 5.052
+                "odd": 4.917
               },
               "draw": {
                 "p": 0.1537,
-                "odd": 3.949
+                "odd": 3.971
               },
               "away": {
                 "p": 0.7533,
-                "odd": 1.679
+                "odd": 1.669
               }
             },
             "dc": {
               "1X": {
                 "p": 0.2467,
-                "odd": 2.182
+                "odd": 2.195
               },
               "X2": {
                 "p": 0.9071,
-                "odd": 1.184
+                "odd": 1.189
               },
               "12": {
                 "p": 0.8463,
@@ -6443,31 +6454,31 @@
               "1.5": {
                 "over": {
                   "p": 0.9077,
-                  "odd": 1.265
+                  "odd": 1.255
                 },
                 "under": {
                   "p": 0.0923,
-                  "odd": 3.8
+                  "odd": 3.851
                 }
               },
               "2.5": {
                 "over": {
                   "p": 0.7454,
-                  "odd": 1.802
+                  "odd": 1.792
                 },
                 "under": {
                   "p": 0.2546,
-                  "odd": 2.018
+                  "odd": 2.029
                 }
               },
               "3.5": {
                 "over": {
                   "p": 0.5449,
-                  "odd": 3.011
+                  "odd": 2.961
                 },
                 "under": {
                   "p": 0.4551,
-                  "odd": 1.395
+                  "odd": 1.401
                 }
               },
               "4.5": {
@@ -6477,17 +6488,17 @@
                 },
                 "under": {
                   "p": 0.6503,
-                  "odd": 1.147
+                  "odd": 1.153
                 }
               },
               "5.5": {
                 "over": {
                   "p": 0.1979,
-                  "odd": 10.681
+                  "odd": 10.869
                 },
                 "under": {
                   "p": 0.8021,
-                  "odd": 1.048
+                  "odd": 1.05
                 }
               }
             }
@@ -8409,8 +8420,8 @@
               "type": "1X2",
               "model_prob": 0.3466,
               "fair_odd": 2.886,
-              "book_odd": 2.635,
-              "ev_pct": -8.68,
+              "book_odd": 2.63,
+              "ev_pct": -8.86,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -8427,12 +8438,23 @@
               "needs_odd": false
             },
             {
+              "market": "O/U 1.5 Over",
+              "type": "O/U",
+              "model_prob": 0.71,
+              "fair_odd": 1.408,
+              "book_odd": 1.27,
+              "ev_pct": -9.83,
+              "stake": 20,
+              "recommended": false,
+              "needs_odd": false
+            },
+            {
               "market": "O/U 1.5 Under",
               "type": "O/U",
               "model_prob": 0.29,
               "fair_odd": 3.448,
-              "book_odd": 3.721,
-              "ev_pct": 7.91,
+              "book_odd": 3.624,
+              "ev_pct": 5.1,
               "stake": 5,
               "recommended": false,
               "needs_odd": false
@@ -8442,8 +8464,8 @@
               "type": "O/U",
               "model_prob": 0.5663,
               "fair_odd": 1.766,
-              "book_odd": 1.927,
-              "ev_pct": 9.13,
+              "book_odd": 1.909,
+              "ev_pct": 8.11,
               "stake": 15,
               "recommended": true,
               "needs_odd": false
@@ -8453,8 +8475,8 @@
               "type": "O/U",
               "model_prob": 0.776,
               "fair_odd": 1.289,
-              "book_odd": 1.365,
-              "ev_pct": 5.93,
+              "book_odd": 1.355,
+              "ev_pct": 5.15,
               "stake": 20,
               "recommended": false,
               "needs_odd": false
@@ -8621,7 +8643,7 @@
             "1x2": {
               "home": {
                 "p": 0.3466,
-                "odd": 2.635
+                "odd": 2.63
               },
               "draw": {
                 "p": 0.307,
@@ -8629,7 +8651,7 @@
               },
               "away": {
                 "p": 0.3464,
-                "odd": 2.548
+                "odd": 2.558
               }
             },
             "dc": {
@@ -8655,43 +8677,43 @@
                 },
                 "under": {
                   "p": 0.1052,
-                  "odd": 9.583
+                  "odd": 9.224
                 }
               },
               "1.5": {
                 "over": {
                   "p": 0.71,
-                  "odd": 1.26
+                  "odd": 1.27
                 },
                 "under": {
                   "p": 0.29,
-                  "odd": 3.721
+                  "odd": 3.624
                 }
               },
               "2.5": {
                 "over": {
                   "p": 0.4337,
-                  "odd": 1.832
+                  "odd": 1.852
                 },
                 "under": {
                   "p": 0.5663,
-                  "odd": 1.927
+                  "odd": 1.909
                 }
               },
               "3.5": {
                 "over": {
                   "p": 0.224,
-                  "odd": 3.023
+                  "odd": 3.066
                 },
                 "under": {
                   "p": 0.776,
-                  "odd": 1.365
+                  "odd": 1.355
                 }
               },
               "4.5": {
                 "over": {
                   "p": 0.0975,
-                  "odd": 5.648
+                  "odd": 5.798
                 },
                 "under": {
                   "p": 0.9025,
@@ -8701,7 +8723,7 @@
               "5.5": {
                 "over": {
                   "p": 0.0365,
-                  "odd": 8.991
+                  "odd": 9.101
                 },
                 "under": {
                   "p": 0.9635,
